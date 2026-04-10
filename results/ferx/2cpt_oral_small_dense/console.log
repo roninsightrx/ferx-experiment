@@ -1,0 +1,104 @@
+Model: 2cpt_oral
+Data:  20 subjects, 160 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/2cpt_oral_small_dense.csv
+Starting FOCE estimation...
+  20 subjects, 160 observations
+  5 thetas, 5 etas, 1 sigmas
+Starting NLopt Slsqp optimization (11 parameters)...
+Eval    1: OFV = -247.241456
+Eval    5: OFV = -290.105203
+Eval    9: OFV = -303.376053
+Eval   13: OFV = -318.567839
+Eval   17: OFV = -323.099942
+Eval   18: OFV = -323.579186
+Eval   21: OFV = -326.618570
+Eval   22: OFV = -326.659273
+Eval   24: OFV = -330.291514
+Eval   25: OFV = -330.385959
+Eval   28: OFV = -332.032478
+Eval   29: OFV = -332.233710
+Eval   32: OFV = -333.169962
+Eval   36: OFV = -335.662605
+Eval   40: OFV = -336.398489
+Eval   41: OFV = -336.425666
+Eval   44: OFV = -336.520803
+Eval   45: OFV = -336.646257
+Eval   46: OFV = -336.646272
+Eval   48: OFV = -339.036714
+Eval   49: OFV = -339.071157
+Eval   51: OFV = -339.539415
+Eval   54: OFV = -342.329066
+Eval   57: OFV = -342.329967
+Eval   58: OFV = -342.422946
+Eval   59: OFV = -342.426464
+Eval   61: OFV = -342.514873
+Eval   62: OFV = -342.524456
+Eval   65: OFV = -342.544747
+Eval   66: OFV = -342.544855
+Eval   69: OFV = -342.564720
+Eval  102: OFV = -342.645118
+Eval  103: OFV = -342.652156
+Eval  104: OFV = -342.667227
+Eval  105: OFV = -342.727084
+Eval  106: OFV = -342.758625
+Eval  107: OFV = -342.759020
+Eval  108: OFV = -342.762261
+Eval  111: OFV = -342.805279
+Eval  112: OFV = -342.812451
+Eval  116: OFV = -342.864365
+Eval  132: OFV = -343.274111
+Eval  133: OFV = -344.341027
+Eval  155: OFV = -344.341035
+Eval  160: OFV = -344.416384
+NLopt finished: XtolReached
+Final OFV = -342.706227
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: YES
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -342.7062
+AIC:  -320.7062
+BIC:  -286.8793
+
+Subjects: 20  Observations: 160  Parameters: 11
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 4.682857     0.180645        3.9
+TVV1                12.916533     1.286443       10.0
+TVQ                  3.255672     0.193109        5.9
+TVV2                40.229791     2.603785        6.5
+TVKA                 0.458667     0.040942        8.9
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.067123  (CV% = 25.9)  SE = 0.011262
+  OMEGA(2,2) = 0.179073  (CV% = 42.3)  SE = 0.036500
+  OMEGA(3,3) = 0.039919  (CV% = 20.0)  SE = 0.014555
+  OMEGA(4,4) = 0.104585  (CV% = 32.3)  SE = 0.023709
+  OMEGA(5,5) = 0.057981  (CV% = 24.1)  SE = 0.019872
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.194023  SE = 0.012475
+============================================================
+
+Residuals written to 2cpt_oral-sdtab.csv
+Estimates written to 2cpt_oral-fit.yaml
+Elapsed estimation time: 13.795s
+Timing written to 2cpt_oral-timing.txt
+
+Fit completed!
+OFV: -342.7062
+Elapsed: 13.795s
+  TVCL = 4.682857
+  TVV1 = 12.916533
+  TVQ = 3.255672
+  TVV2 = 40.229791
+  TVKA = 0.458667

@@ -1,0 +1,73 @@
+Model: 1cpt_iv
+Data:  100 subjects, 200 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_iv_medium_sparse.csv
+Starting FOCE estimation...
+  100 subjects, 200 observations
+  2 thetas, 2 etas, 1 sigmas
+Starting NLopt Slsqp optimization (5 parameters)...
+Eval    1: OFV = 5.995933
+Eval    5: OFV = -124.705527
+Eval    6: OFV = -124.705555
+Eval    9: OFV = -160.513045
+Eval   14: OFV = -160.665517
+Eval   15: OFV = -160.665664
+Eval   19: OFV = -162.096313
+Eval   22: OFV = -162.640661
+Eval   23: OFV = -182.023057
+Eval   24: OFV = -182.023164
+Eval   26: OFV = -188.497865
+Eval   27: OFV = -188.497988
+Eval   29: OFV = -215.814835
+Eval   32: OFV = -226.073162
+Eval   38: OFV = -226.076452
+Eval  442: OFV = -226.300074
+Eval  477: OFV = -226.300080
+Eval  549: OFV = -226.300134
+Eval  561: OFV = -226.300159
+Eval  596: OFV = -226.300162
+NLopt finished: MaxEvalReached
+Final OFV = -226.299968
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: NO
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -226.3000
+AIC:  -216.3000
+BIC:  -199.8084
+
+Subjects: 100  Observations: 200  Parameters: 5
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 4.692204     0.108346        2.3
+TVV                 45.297675     1.192324        2.6
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.078880  (CV% = 28.1)  SE = 0.007025
+  OMEGA(2,2) = 0.074834  (CV% = 27.4)  SE = 0.008540
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.209158  SE = 0.023097
+
+--- Warnings ---
+  * Outer optimization did not converge
+============================================================
+
+Residuals written to 1cpt_iv-sdtab.csv
+Estimates written to 1cpt_iv-fit.yaml
+Elapsed estimation time: 28.386s
+Timing written to 1cpt_iv-timing.txt
+
+Fit completed!
+OFV: -226.3000
+Elapsed: 28.386s
+  TVCL = 4.692204
+  TVV = 45.297675

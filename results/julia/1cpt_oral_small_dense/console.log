@@ -1,0 +1,56 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -386.165
+[ Info: Evaluation 7: OFV = -422.561
+[ Info: Evaluation 11: OFV = -437.130
+[ Info: Evaluation 15: OFV = -447.316
+[ Info: Evaluation 19: OFV = -450.746
+[ Info: Evaluation 23: OFV = -452.530
+[ Info: Evaluation 27: OFV = -453.004
+[ Info: Evaluation 31: OFV = -453.322
+[ Info: Evaluation 34: OFV = -454.172
+[ Info: Evaluation 37: OFV = -456.397
+[ Info: Evaluation 41: OFV = -457.754
+[ Info: Evaluation 45: OFV = -457.944
+[ Info: Evaluation 48: OFV = -459.909
+[ Info: Evaluation 50: OFV = -460.361
+[ Info: Evaluation 51: OFV = -460.544
+[ Info: Evaluation 62: OFV = -460.544
+[ Info: FOCE optimization converged in 63 evaluations (1.5 s, |∇|∞ = 9.42e-01)
+[ Info: Final OFV = -460.544
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -460.544
+  AIC:          -440.544
+  BIC:          -409.792
+  Subjects:     20
+  Observations: 160
+  Parameters:   10
+  Iterations:   63
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.897     0.05292       1.1%
+    TVV                      52.15     0.05652       0.1%
+    TVKA                     0.841     0.08403      10.0%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.07387
+    OMEGA(2,2) = 0.06184
+    OMEGA(3,3) = 0.2025
+
+  SIGMA:
+    SIGMA(1) = 0.04077
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_oral_small_dense/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 18.9s

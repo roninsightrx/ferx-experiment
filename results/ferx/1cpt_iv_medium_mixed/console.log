@@ -1,0 +1,59 @@
+Model: 1cpt_iv
+Data:  100 subjects, 500 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_iv_medium_mixed.csv
+Starting FOCE estimation...
+  100 subjects, 500 observations
+  2 thetas, 2 etas, 1 sigmas
+Starting NLopt Slsqp optimization (5 parameters)...
+Eval    1: OFV = -245.889881
+Eval    5: OFV = -468.631355
+Eval    8: OFV = -535.707721
+Eval   12: OFV = -616.641645
+Eval   13: OFV = -616.641687
+Eval   15: OFV = -657.476577
+NLopt finished: MaxEvalReached
+Final OFV = -657.476151
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: NO
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -657.4762
+AIC:  -647.4762
+BIC:  -626.4031
+
+Subjects: 100  Observations: 500  Parameters: 5
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 5.519786     0.112071        2.0
+TVV                 34.991693     1.281034        3.7
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.062155  (CV% = 24.9)  SE = 0.004208
+  OMEGA(2,2) = 0.496812  (CV% = 70.5)  SE = 0.056645
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.161945  SE = 0.005692
+
+--- Warnings ---
+  * Outer optimization did not converge
+============================================================
+
+Residuals written to 1cpt_iv-sdtab.csv
+Estimates written to 1cpt_iv-fit.yaml
+Elapsed estimation time: 30.417s
+Timing written to 1cpt_iv-timing.txt
+
+Fit completed!
+OFV: -657.4762
+Elapsed: 30.417s
+  TVCL = 5.519786
+  TVV = 34.991693

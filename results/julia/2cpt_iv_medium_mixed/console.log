@@ -1,0 +1,67 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = 70.844
+[ Info: Evaluation 7: OFV = -344.277
+[ Info: Evaluation 11: OFV = -419.955
+[ Info: Evaluation 15: OFV = -466.889
+[ Info: Evaluation 19: OFV = -477.034
+[ Info: Evaluation 22: OFV = -486.332
+[ Info: Evaluation 23: OFV = -518.203
+[ Info: Evaluation 27: OFV = -529.724
+[ Info: Evaluation 31: OFV = -534.852
+[ Info: Evaluation 35: OFV = -538.418
+[ Info: Evaluation 39: OFV = -538.477
+[ Info: Evaluation 40: OFV = -538.522
+[ Info: Evaluation 44: OFV = -539.875
+[ Info: Evaluation 48: OFV = -546.008
+[ Info: Evaluation 52: OFV = -554.161
+[ Info: Evaluation 56: OFV = -554.346
+[ Info: Evaluation 59: OFV = -556.687
+[ Info: Evaluation 62: OFV = -570.740
+[ Info: Evaluation 66: OFV = -572.895
+[ Info: Evaluation 70: OFV = -576.621
+[ Info: Evaluation 72: OFV = -577.096
+[ Info: Evaluation 73: OFV = -581.317
+[ Info: Evaluation 75: OFV = -586.324
+[ Info: Evaluation 76: OFV = -588.555
+[ Info: Evaluation 77: OFV = -589.559
+[ Info: FOCE optimization converged in 89 evaluations (4.9 s, |∇|∞ = 7.22e+00)
+[ Info: Final OFV = -589.559
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: TwoCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -589.559
+  AIC:          -559.559
+  BIC:          -496.339
+  Subjects:     100
+  Observations: 500
+  Parameters:   15
+  Iterations:   89
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                      4.93     0.02855       0.6%
+    TVV1                     18.79     0.03074       0.2%
+    TVQ                      3.058     0.05646       1.8%
+    TVV2                     28.99     0.07759       0.3%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.07535
+    OMEGA(2,2) = 0.05932
+    OMEGA(3,3) = 0.1097
+    OMEGA(4,4) = 0.1439
+
+  SIGMA:
+    SIGMA(1) = 0.04061
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/2cpt_iv_medium_mixed/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 15.74s

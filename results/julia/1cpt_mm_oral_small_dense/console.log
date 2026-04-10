@@ -1,0 +1,50 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = 6345246.703
+[ Info: FOCE optimization converged in 1 evaluations (8.5 s, |∇|∞ = 5.52e+06)
+[ Info: Final OFV = 6345246.703
+[ Info: Running covariance step...
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+
+============================================================
+  FOCE Estimation Results: MMOral
+============================================================
+  Method:       FOCE-I (eta-epsilon interaction)
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   6345246.703
+  AIC:          6345262.703
+  BIC:          6345287.304
+  Subjects:     20
+  Observations: 160
+  Parameters:   8
+  Iterations:   1
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVVMAX                       6     0.06928       1.2%
+    TVKM                         9     0.03666       0.4%
+    TVV                         18     0.03784       0.2%
+    TVKA                      2.25           0       0.0%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.225
+    OMEGA(2,2) = 0.15
+
+  SIGMA:
+    SIGMA(1) = 0.06
+
+  WARNINGS:
+    ! Inner optimizer failed on 2/2 evaluations — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_mm_oral_small_dense/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 30.15s

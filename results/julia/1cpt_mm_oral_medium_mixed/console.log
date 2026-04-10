@@ -1,0 +1,70 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -2925.722
+[ Info: Evaluation 7: OFV = -3104.637
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+[ Info: Evaluation 18: OFV = -3108.054
+[ Info: FOCE optimization converged in 19 evaluations (304.2 s, |∇|∞ = 6.42e+02)
+[ Info: Final OFV = -3108.054
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: MMOral
+============================================================
+  Method:       FOCE-I (eta-epsilon interaction)
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -3108.054
+  AIC:          -3092.054
+  BIC:          -3058.337
+  Subjects:     100
+  Observations: 500
+  Parameters:   8
+  Iterations:   19
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVVMAX                   4.985     0.08417       1.7%
+    TVKM                     10.48     0.08598       0.8%
+    TVV                      14.82     0.02581       0.2%
+    TVKA                     1.885       0.061       3.2%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.2133
+    OMEGA(2,2) = 0.1607
+
+  SIGMA:
+    SIGMA(1) = 0.06399
+
+  WARNINGS:
+    ! Inner optimizer failed on 15/20 evaluations — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_mm_oral_medium_mixed/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 342.42s

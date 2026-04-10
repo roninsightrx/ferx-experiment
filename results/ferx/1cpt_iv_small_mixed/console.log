@@ -1,0 +1,197 @@
+Model: 1cpt_iv
+Data:  20 subjects, 100 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_iv_small_mixed.csv
+Starting FOCE estimation...
+  20 subjects, 100 observations
+  2 thetas, 2 etas, 1 sigmas
+Starting NLopt Slsqp optimization (5 parameters)...
+Eval    1: OFV = 6400.801564
+Eval    2: OFV = 267.648735
+Eval    3: OFV = 137.001740
+Eval    6: OFV = 54.709232
+Eval    9: OFV = -16.224571
+Eval   12: OFV = -29.745143
+Eval   16: OFV = -43.049630
+Eval   20: OFV = -43.318201
+Eval   24: OFV = -46.050094
+Eval   31: OFV = -46.052861
+Eval   40: OFV = -46.106063
+Eval   41: OFV = -46.108440
+Eval   46: OFV = -46.119345
+Eval   47: OFV = -46.133057
+Eval   54: OFV = -46.148103
+Eval   55: OFV = -46.152107
+Eval   61: OFV = -46.154629
+Eval   62: OFV = -46.164364
+Eval   70: OFV = -46.169929
+Eval   82: OFV = -46.173767
+Eval   91: OFV = -46.176770
+Eval  100: OFV = -46.178614
+Eval  112: OFV = -46.180194
+Eval  124: OFV = -46.181797
+Eval  136: OFV = -46.183053
+Eval  148: OFV = -46.184273
+Eval  160: OFV = -46.185437
+Eval  168: OFV = -46.186715
+Eval  180: OFV = -46.187710
+Eval  192: OFV = -46.189430
+Eval  204: OFV = -46.190583
+Eval  216: OFV = -46.191751
+Eval  228: OFV = -46.192794
+Eval  240: OFV = -46.193875
+Eval  252: OFV = -46.194951
+Eval  264: OFV = -46.196036
+Eval  276: OFV = -46.197121
+Eval  288: OFV = -46.198209
+Eval  300: OFV = -46.199338
+Eval  312: OFV = -46.200430
+Eval  324: OFV = -46.204136
+Eval  348: OFV = -46.204957
+Eval  372: OFV = -46.206035
+Eval  384: OFV = -46.207046
+Eval  396: OFV = -46.208189
+Eval  408: OFV = -46.209282
+Eval  420: OFV = -46.210404
+Eval  432: OFV = -46.211528
+Eval  444: OFV = -46.212655
+Eval  456: OFV = -46.213784
+Eval  465: OFV = -46.214667
+Eval  477: OFV = -46.215664
+Eval  489: OFV = -46.217175
+Eval  501: OFV = -46.218296
+Eval  513: OFV = -46.219406
+Eval  525: OFV = -46.220528
+Eval  537: OFV = -46.221550
+Eval  549: OFV = -46.222644
+Eval  561: OFV = -46.223722
+Eval  573: OFV = -46.224783
+Eval  585: OFV = -46.225888
+Eval  597: OFV = -46.226972
+Eval  609: OFV = -46.228270
+Eval  621: OFV = -46.229144
+Eval  633: OFV = -46.230233
+Eval  645: OFV = -46.231234
+Eval  657: OFV = -46.232411
+Eval  669: OFV = -46.233502
+Eval  681: OFV = -46.234594
+Eval  693: OFV = -46.235687
+Eval  705: OFV = -46.236789
+Eval  717: OFV = -46.237872
+Eval  729: OFV = -46.238966
+Eval  741: OFV = -46.240060
+Eval  753: OFV = -46.241153
+Eval  765: OFV = -46.242213
+Eval  777: OFV = -46.243342
+Eval  789: OFV = -46.244435
+Eval  801: OFV = -46.245559
+Eval  813: OFV = -46.246622
+Eval  825: OFV = -46.247714
+Eval  837: OFV = -46.248806
+Eval  857: OFV = -46.249206
+Eval  869: OFV = -46.251131
+Eval  881: OFV = -46.252183
+Eval  893: OFV = -46.253226
+Eval  905: OFV = -46.254200
+Eval  917: OFV = -46.255142
+Eval  929: OFV = -46.256089
+Eval  941: OFV = -46.257023
+Eval  953: OFV = -46.257977
+Eval  965: OFV = -46.258925
+Eval  977: OFV = -46.259865
+Eval  989: OFV = -46.260808
+Eval 1001: OFV = -46.261752
+Eval 1013: OFV = -46.262696
+Eval 1025: OFV = -46.263632
+Eval 1037: OFV = -46.264575
+Eval 1049: OFV = -46.265514
+Eval 1061: OFV = -46.266451
+Eval 1073: OFV = -46.267388
+Eval 1085: OFV = -46.268158
+Eval 1097: OFV = -46.268555
+Eval 1109: OFV = -46.268890
+Eval 1121: OFV = -46.269068
+Eval 1133: OFV = -46.269104
+Eval 1134: OFV = -46.270127
+Eval 1146: OFV = -46.271484
+Eval 1158: OFV = -46.272819
+Eval 1170: OFV = -46.274135
+Eval 1182: OFV = -46.275422
+Eval 1194: OFV = -46.276687
+Eval 1206: OFV = -46.277898
+Eval 1218: OFV = -46.279073
+Eval 1230: OFV = -46.280210
+Eval 1242: OFV = -46.281284
+Eval 1254: OFV = -46.282318
+Eval 1266: OFV = -46.283308
+Eval 1278: OFV = -46.284259
+Eval 1290: OFV = -46.285175
+Eval 1302: OFV = -46.286062
+Eval 1314: OFV = -46.286927
+Eval 1326: OFV = -46.287778
+Eval 1338: OFV = -46.288618
+Eval 1350: OFV = -46.289445
+Eval 1362: OFV = -46.290285
+Eval 1374: OFV = -46.291115
+Eval 1386: OFV = -46.291956
+Eval 1398: OFV = -46.292805
+Eval 1410: OFV = -46.293657
+Eval 1422: OFV = -46.294535
+Eval 1434: OFV = -46.295362
+Eval 1446: OFV = -46.296239
+Eval 1458: OFV = -46.297099
+Eval 1470: OFV = -46.297951
+Eval 1482: OFV = -46.298786
+Eval 1494: OFV = -46.299599
+Eval 1506: OFV = -46.300380
+Eval 1518: OFV = -46.301116
+Eval 1530: OFV = -46.301799
+Eval 1538: OFV = -46.520915
+Eval 1550: OFV = -47.740799
+Eval 1562: OFV = -48.913566
+Eval 1574: OFV = -50.038436
+Eval 1586: OFV = -51.121641
+Eval 1598: OFV = -52.162125
+Eval 1602: OFV = -52.864157
+NLopt finished: FtolReached
+Final OFV = -51.781734
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: YES
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -51.7817
+AIC:  -41.7817
+BIC:  -28.7559
+
+Subjects: 20  Observations: 100  Parameters: 5
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 4.008606     0.358216        8.9
+TVV                 83.995028     1.464403        1.7
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.018583  (CV% = 13.6)  SE = 0.008639
+  OMEGA(2,2) = 0.425083  (CV% = 65.2)  SE = 0.096176
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.464587  SE = 0.035633
+============================================================
+
+Residuals written to 1cpt_iv-sdtab.csv
+Estimates written to 1cpt_iv-fit.yaml
+Elapsed estimation time: 7.059s
+Timing written to 1cpt_iv-timing.txt
+
+Fit completed!
+OFV: -51.7817
+Elapsed: 7.059s
+  TVCL = 4.008606
+  TVV = 83.995028

@@ -1,0 +1,193 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -990.275
+[ Info: Evaluation 7: OFV = -1338.430
+[ Info: Evaluation 11: OFV = -1459.481
+[ Info: Evaluation 15: OFV = -1462.819
+[ Info: Evaluation 16: OFV = -1489.177
+[ Info: Evaluation 20: OFV = -1523.587
+[ Info: Evaluation 24: OFV = -1536.955
+[ Info: Evaluation 28: OFV = -1542.943
+[ Info: Evaluation 32: OFV = -1548.412
+[ Info: Evaluation 37: OFV = -1548.831
+[ Info: Evaluation 42: OFV = -1553.442
+[ Info: Evaluation 47: OFV = -1554.608
+[ Info: Evaluation 51: OFV = -1555.913
+[ Info: Evaluation 55: OFV = -1563.520
+[ Info: Evaluation 59: OFV = -1574.354
+[ Info: Evaluation 63: OFV = -1577.524
+[ Info: Evaluation 69: OFV = -1577.719
+[ Info: Evaluation 73: OFV = -1582.230
+[ Info: Evaluation 77: OFV = -1582.353
+[ Info: Evaluation 79: OFV = -1582.828
+[ Info: Evaluation 83: OFV = -1583.903
+[ Info: Evaluation 87: OFV = -1587.859
+[ Info: Evaluation 91: OFV = -1590.404
+[ Info: Evaluation 99: OFV = -1590.404
+[ Info: Evaluation 100: OFV = -1590.404
+[ Info: Evaluation 107: OFV = -1591.692
+[ Info: Evaluation 111: OFV = -1593.651
+[ Info: Evaluation 115: OFV = -1594.420
+[ Info: Evaluation 118: OFV = -1600.034
+[ Info: Evaluation 121: OFV = -1603.216
+[ Info: Evaluation 123: OFV = -1607.596
+[ Info: Evaluation 124: OFV = -1610.400
+[ Info: Evaluation 125: OFV = -1612.327
+[ Info: Evaluation 126: OFV = -1612.388
+[ Info: Evaluation 127: OFV = -1612.539
+[ Info: Evaluation 130: OFV = -1612.573
+[ Info: Evaluation 132: OFV = -1613.265
+[ Info: Evaluation 135: OFV = -1613.301
+[ Info: Evaluation 138: OFV = -1613.384
+[ Info: Evaluation 142: OFV = -1613.451
+[ Info: Evaluation 147: OFV = -1613.469
+[ Info: Evaluation 153: OFV = -1613.489
+[ Info: Evaluation 159: OFV = -1613.491
+[ Info: Evaluation 160: OFV = -1613.498
+[ Info: Evaluation 172: OFV = -1613.500
+[ Info: Evaluation 182: OFV = -1613.507
+[ Info: Evaluation 183: OFV = -1613.508
+[ Info: Evaluation 202: OFV = -1613.515
+[ Info: Evaluation 203: OFV = -1613.516
+[ Info: Evaluation 222: OFV = -1613.518
+[ Info: Evaluation 223: OFV = -1613.521
+[ Info: Evaluation 246: OFV = -1613.521
+[ Info: Evaluation 247: OFV = -1613.523
+[ Info: Evaluation 270: OFV = -1613.524
+[ Info: Evaluation 271: OFV = -1613.525
+[ Info: Evaluation 293: OFV = -1613.526
+[ Info: Evaluation 294: OFV = -1613.527
+[ Info: Evaluation 317: OFV = -1613.527
+[ Info: Evaluation 318: OFV = -1613.528
+[ Info: Evaluation 341: OFV = -1613.528
+[ Info: Evaluation 342: OFV = -1613.528
+[ Info: Evaluation 366: OFV = -1613.529
+[ Info: Evaluation 390: OFV = -1613.529
+[ Info: Evaluation 414: OFV = -1613.529
+[ Info: Evaluation 438: OFV = -1613.529
+[ Info: Evaluation 450: OFV = -1613.530
+[ Info: Evaluation 462: OFV = -1613.530
+[ Info: Evaluation 473: OFV = -1613.530
+[ Info: Evaluation 474: OFV = -1613.531
+[ Info: Evaluation 497: OFV = -1613.531
+[ Info: Evaluation 498: OFV = -1613.532
+[ Info: Evaluation 521: OFV = -1613.532
+[ Info: Evaluation 522: OFV = -1613.533
+[ Info: Evaluation 545: OFV = -1613.533
+[ Info: Evaluation 546: OFV = -1613.533
+[ Info: Evaluation 569: OFV = -1613.534
+[ Info: Evaluation 570: OFV = -1613.534
+[ Info: Evaluation 593: OFV = -1613.534
+[ Info: Evaluation 594: OFV = -1613.535
+[ Info: Evaluation 617: OFV = -1613.535
+[ Info: Evaluation 641: OFV = -1613.536
+[ Info: Evaluation 665: OFV = -1613.536
+[ Info: Evaluation 689: OFV = -1613.536
+[ Info: Evaluation 713: OFV = -1613.537
+[ Info: Evaluation 714: OFV = -1613.537
+[ Info: Evaluation 737: OFV = -1613.537
+[ Info: Evaluation 738: OFV = -1613.537
+[ Info: Evaluation 761: OFV = -1613.537
+[ Info: Evaluation 762: OFV = -1613.538
+[ Info: Evaluation 774: OFV = -1613.538
+[ Info: Evaluation 786: OFV = -1613.538
+[ Info: Evaluation 798: OFV = -1613.538
+[ Info: Evaluation 810: OFV = -1613.538
+[ Info: Evaluation 822: OFV = -1613.538
+[ Info: Evaluation 834: OFV = -1613.538
+[ Info: Evaluation 846: OFV = -1613.539
+[ Info: Evaluation 858: OFV = -1613.539
+[ Info: Evaluation 870: OFV = -1613.539
+[ Info: Evaluation 882: OFV = -1613.539
+[ Info: Evaluation 894: OFV = -1613.539
+[ Info: Evaluation 906: OFV = -1613.539
+[ Info: Evaluation 918: OFV = -1613.539
+[ Info: Evaluation 930: OFV = -1613.540
+[ Info: Evaluation 942: OFV = -1613.540
+[ Info: Evaluation 954: OFV = -1613.540
+[ Info: Evaluation 966: OFV = -1613.540
+[ Info: Evaluation 978: OFV = -1613.540
+[ Info: Evaluation 990: OFV = -1613.540
+[ Info: Evaluation 1002: OFV = -1613.540
+[ Info: Evaluation 1014: OFV = -1613.540
+[ Info: Evaluation 1026: OFV = -1613.540
+[ Info: Evaluation 1038: OFV = -1613.540
+[ Info: Evaluation 1050: OFV = -1613.540
+[ Info: Evaluation 1062: OFV = -1613.541
+[ Info: Evaluation 1074: OFV = -1613.541
+[ Info: Evaluation 1086: OFV = -1613.541
+[ Info: Evaluation 1098: OFV = -1613.541
+[ Info: Evaluation 1110: OFV = -1613.541
+[ Info: Evaluation 1122: OFV = -1613.541
+[ Info: Evaluation 1134: OFV = -1613.541
+[ Info: Evaluation 1146: OFV = -1613.541
+[ Info: Evaluation 1158: OFV = -1613.541
+[ Info: Evaluation 1170: OFV = -1613.541
+[ Info: Evaluation 1182: OFV = -1613.541
+[ Info: Evaluation 1194: OFV = -1613.541
+[ Info: Evaluation 1206: OFV = -1613.541
+[ Info: Evaluation 1218: OFV = -1613.541
+[ Info: Evaluation 1230: OFV = -1613.541
+[ Info: Evaluation 1242: OFV = -1613.541
+[ Info: Evaluation 1254: OFV = -1613.541
+[ Info: Evaluation 1266: OFV = -1613.541
+[ Info: Evaluation 1278: OFV = -1613.541
+[ Info: Evaluation 1290: OFV = -1613.541
+[ Info: Evaluation 1302: OFV = -1613.541
+[ Info: Evaluation 1314: OFV = -1613.541
+[ Info: Evaluation 1326: OFV = -1613.541
+[ Info: Evaluation 1338: OFV = -1613.541
+[ Info: Evaluation 1350: OFV = -1613.541
+[ Info: Evaluation 1362: OFV = -1613.541
+[ Info: Evaluation 1374: OFV = -1613.541
+[ Info: Evaluation 1398: OFV = -1613.541
+[ Info: Evaluation 1639: OFV = -1613.541
+[ Info: Evaluation 1651: OFV = -1613.541
+[ Info: Evaluation 1663: OFV = -1613.541
+[ Info: Evaluation 1687: OFV = -1613.541
+[ Info: Evaluation 1711: OFV = -1613.541
+[ Info: FOCE optimization max iterations reached in 11000 evaluations (599.6 s, |∇|∞ = 1.19e+01)
+[ Info: Final OFV = -1613.541
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: TwoCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -1613.541
+  AIC:          -1571.541
+  BIC:          -1473.165
+  Subjects:     100
+  Observations: 800
+  Parameters:   21
+  Iterations:   11000
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.649     0.02567       0.6%
+    TVV1                     9.716     0.07375       0.8%
+    TVQ                      2.984     0.04644       1.6%
+    TVV2                     39.43     0.03891       0.1%
+    TVKA                    0.4371     0.06263      14.3%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.06261
+    OMEGA(2,2) = 0.3141
+    OMEGA(3,3) = 0.1249
+    OMEGA(4,4) = 0.07134
+    OMEGA(5,5) = 0.1188
+
+  SIGMA:
+    SIGMA(1) = 0.035
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/2cpt_oral_medium_dense/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 624.02s

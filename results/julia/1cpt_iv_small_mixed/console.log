@@ -1,0 +1,44 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = 6385.212
+[ Info: Evaluation 4: OFV = 155.754
+[ Info: Evaluation 7: OFV = 133.125
+[ Info: Evaluation 10: OFV = 21.590
+[ Info: Evaluation 16: OFV = 21.162
+[ Info: Evaluation 17: OFV = 20.084
+[ Info: FOCE optimization converged in 30 evaluations (0.8 s, |∇|∞ = 6.13e+02)
+[ Info: Final OFV = 20.084
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   20.084
+  AIC:          32.084
+  BIC:          47.715
+  Subjects:     20
+  Observations: 100
+  Parameters:   6
+  Iterations:   30
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     2.602           0       0.0%
+    TVV                      90.96           0       0.0%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.2466
+    OMEGA(2,2) = 0.2678
+
+  SIGMA:
+    SIGMA(1) = 0.108
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_iv_small_mixed/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 8.59s

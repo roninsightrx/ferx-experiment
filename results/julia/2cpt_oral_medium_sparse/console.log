@@ -1,0 +1,70 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -319.068
+[ Info: Evaluation 6: OFV = -353.065
+[ Info: Evaluation 10: OFV = -360.821
+[ Info: Evaluation 14: OFV = -361.798
+[ Info: Evaluation 15: OFV = -366.198
+[ Info: Evaluation 20: OFV = -367.497
+[ Info: Evaluation 24: OFV = -369.368
+[ Info: Evaluation 28: OFV = -372.812
+[ Info: Evaluation 32: OFV = -376.297
+[ Info: Evaluation 36: OFV = -377.721
+[ Info: Evaluation 52: OFV = -380.757
+[ Info: Evaluation 56: OFV = -382.332
+[ Info: Evaluation 57: OFV = -382.385
+[ Info: Evaluation 61: OFV = -383.312
+[ Info: Evaluation 66: OFV = -383.446
+[ Info: Evaluation 72: OFV = -383.996
+[ Info: Evaluation 73: OFV = -384.326
+[ Info: Evaluation 78: OFV = -384.423
+[ Info: Evaluation 85: OFV = -384.532
+[ Info: Evaluation 90: OFV = -384.708
+[ Info: Evaluation 113: OFV = -386.565
+[ Info: Evaluation 128: OFV = -386.827
+[ Info: Evaluation 168: OFV = -386.889
+[ Info: Evaluation 169: OFV = -386.918
+[ Info: Evaluation 187: OFV = -386.971
+[ Info: Evaluation 734: OFV = -387.408
+[ Info: FOCE optimization converged in 759 evaluations (21.3 s, |∇|∞ = 8.77e+00)
+[ Info: Final OFV = -387.408
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: TwoCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -387.408
+  AIC:          -345.408
+  BIC:          -276.143
+  Subjects:     100
+  Observations: 200
+  Parameters:   21
+  Iterations:   759
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.749     0.06135       1.3%
+    TVV1                     10.36      0.1882       1.8%
+    TVQ                      2.484      0.1888       7.6%
+    TVV2                     31.53      0.1351       0.4%
+    TVKA                    0.3664      0.1588      43.4%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.1131
+    OMEGA(2,2) = 0.105
+    OMEGA(3,3) = 0.03637
+    OMEGA(4,4) = 0.173
+    OMEGA(5,5) = 0.1809
+
+  SIGMA:
+    SIGMA(1) = 0.04953
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/2cpt_oral_medium_sparse/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 45.61s

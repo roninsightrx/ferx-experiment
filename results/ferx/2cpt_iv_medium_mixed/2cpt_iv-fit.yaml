@@ -1,0 +1,54 @@
+model:
+  converged: true
+  method: FOCE
+
+objective_function:
+  ofv: -579.824884
+  aic: -561.824884
+  bic: -523.893411
+
+data:
+  n_subjects: 100
+  n_observations: 500
+  n_parameters: 9
+
+theta:
+  TVCL:
+    estimate: 5.012858
+    se: 0.102700
+    rse_pct: 2.05
+  TVV1:
+    estimate: 18.982048
+    se: 0.393808
+    rse_pct: 2.07
+  TVQ:
+    estimate: 3.158328
+    se: 0.120485
+    rse_pct: 3.81
+  TVV2:
+    estimate: 31.522992
+    se: 1.610803
+    rse_pct: 5.11
+
+omega:
+  omega_11:
+    variance: 0.087513
+    cv_pct: 29.58
+    se: 0.007445
+  omega_22:
+    variance: 0.052224
+    cv_pct: 22.85
+    se: 0.005663
+  omega_33:
+    variance: 0.110492
+    cv_pct: 33.24
+    se: 0.014174
+  omega_44:
+    variance: 0.165050
+    cv_pct: 40.63
+    se: 0.028818
+
+sigma:
+  sigma_1:
+    estimate: 0.202843
+    se: 0.007040

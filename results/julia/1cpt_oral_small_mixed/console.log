@@ -1,0 +1,60 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -220.017
+[ Info: Evaluation 8: OFV = -266.987
+[ Info: Evaluation 13: OFV = -270.052
+[ Info: Evaluation 17: OFV = -277.715
+[ Info: Evaluation 21: OFV = -286.498
+[ Info: Evaluation 25: OFV = -288.471
+[ Info: Evaluation 29: OFV = -288.644
+[ Info: Evaluation 33: OFV = -289.178
+[ Info: Evaluation 36: OFV = -291.281
+[ Info: Evaluation 39: OFV = -293.859
+[ Info: Evaluation 42: OFV = -294.203
+[ Info: Evaluation 44: OFV = -294.756
+[ Info: Evaluation 45: OFV = -297.074
+[ Info: Evaluation 48: OFV = -299.887
+[ Info: Evaluation 51: OFV = -302.406
+[ Info: Evaluation 54: OFV = -302.977
+[ Info: Evaluation 57: OFV = -303.302
+[ Info: Evaluation 60: OFV = -303.324
+[ Info: Evaluation 66: OFV = -303.324
+[ Info: Evaluation 67: OFV = -303.324
+[ Info: FOCE optimization converged in 85 evaluations (1.1 s, |∇|∞ = 1.18e+00)
+[ Info: Final OFV = -303.324
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -303.324
+  AIC:          -283.324
+  BIC:          -257.272
+  Subjects:     20
+  Observations: 100
+  Parameters:   10
+  Iterations:   85
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.822     0.04679       1.0%
+    TVV                      48.02      0.0594       0.1%
+    TVKA                    0.7782     0.07834      10.1%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.0258
+    OMEGA(2,2) = 0.06873
+    OMEGA(3,3) = 0.06793
+
+  SIGMA:
+    SIGMA(1) = 0.03986
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_oral_small_mixed/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 18.65s

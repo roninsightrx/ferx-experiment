@@ -1,0 +1,79 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -816.920
+[ Info: Evaluation 7: OFV = -961.811
+[ Info: Evaluation 8: OFV = -1174.692
+[ Info: Evaluation 12: OFV = -1191.743
+[ Info: Evaluation 13: OFV = -1247.591
+[ Info: Evaluation 17: OFV = -1249.114
+[ Info: Evaluation 18: OFV = -1262.801
+[ Info: Evaluation 22: OFV = -1271.653
+[ Info: Evaluation 26: OFV = -1275.027
+[ Info: Evaluation 30: OFV = -1281.401
+[ Info: Evaluation 34: OFV = -1286.278
+[ Info: Evaluation 38: OFV = -1287.013
+[ Info: Evaluation 42: OFV = -1288.123
+[ Info: Evaluation 45: OFV = -1293.832
+[ Info: Evaluation 49: OFV = -1295.635
+[ Info: Evaluation 51: OFV = -1316.295
+[ Info: Evaluation 53: OFV = -1323.962
+[ Info: Evaluation 55: OFV = -1325.339
+[ Info: Evaluation 56: OFV = -1330.841
+[ Info: Evaluation 58: OFV = -1333.779
+[ Info: Evaluation 61: OFV = -1333.790
+[ Info: Evaluation 62: OFV = -1333.800
+[ Info: Evaluation 72: OFV = -1333.913
+[ Info: Evaluation 73: OFV = -1333.951
+[ Info: Evaluation 79: OFV = -1333.951
+[ Info: Evaluation 80: OFV = -1333.952
+[ Info: Evaluation 89: OFV = -1333.957
+[ Info: Evaluation 90: OFV = -1333.966
+[ Info: Evaluation 112: OFV = -1333.973
+[ Info: Evaluation 113: OFV = -1333.977
+[ Info: Evaluation 131: OFV = -1333.982
+[ Info: Evaluation 143: OFV = -1333.983
+[ Info: Evaluation 155: OFV = -1333.984
+[ Info: Evaluation 167: OFV = -1333.987
+[ Info: Evaluation 187: OFV = -1333.989
+[ Info: Evaluation 211: OFV = -1333.989
+[ Info: FOCE optimization max iterations reached in 5500 evaluations (159.6 s, |∇|∞ = 2.59e+01)
+[ Info: Final OFV = -1333.989
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -1333.989
+  AIC:          -1313.989
+  BIC:          -1271.843
+  Subjects:     100
+  Observations: 500
+  Parameters:   10
+  Iterations:   5500
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.449     0.02768       0.6%
+    TVV                      48.11     0.03207       0.1%
+    TVKA                    0.7632     0.04376       5.7%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.06599
+    OMEGA(2,2) = 0.05321
+    OMEGA(3,3) = 0.09079
+
+  SIGMA:
+    SIGMA(1) = 0.04819
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_oral_medium_mixed/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 177.32s

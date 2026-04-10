@@ -1,0 +1,38 @@
+model:
+  converged: true
+  method: FOCE
+
+objective_function:
+  ofv: -1140.539213
+  aic: -1130.539213
+  bic: -1107.116154
+
+data:
+  n_subjects: 100
+  n_observations: 800
+  n_parameters: 5
+
+theta:
+  TVCL:
+    estimate: 5.009469
+    se: 0.094075
+    rse_pct: 1.88
+  TVV:
+    estimate: 46.388858
+    se: 0.846079
+    rse_pct: 1.82
+
+omega:
+  omega_11:
+    variance: 0.095774
+    cv_pct: 30.95
+    se: 0.007190
+  omega_22:
+    variance: 0.092426
+    cv_pct: 30.40
+    se: 0.007087
+
+sigma:
+  sigma_1:
+    estimate: 0.203648
+    se: 0.005265

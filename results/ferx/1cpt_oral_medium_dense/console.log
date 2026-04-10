@@ -1,0 +1,87 @@
+Model: 1cpt_oral
+Data:  100 subjects, 800 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_oral_medium_dense.csv
+Starting FOCE estimation...
+  100 subjects, 800 observations
+  3 thetas, 3 etas, 1 sigmas
+Starting NLopt Slsqp optimization (7 parameters)...
+Eval    1: OFV = -1326.087531
+Eval    5: OFV = -1405.129973
+Eval    6: OFV = -1867.327698
+Eval    7: OFV = -1867.327735
+Eval    9: OFV = -1985.350262
+Eval   10: OFV = -1985.350809
+Eval   13: OFV = -2089.268271
+Eval   14: OFV = -2089.332625
+Eval   17: OFV = -2096.719326
+Eval   21: OFV = -2121.488322
+Eval   22: OFV = -2121.488446
+Eval   32: OFV = -2121.489124
+Eval   36: OFV = -2145.740351
+Eval   37: OFV = -2145.740555
+Eval   47: OFV = -2145.740776
+Eval   59: OFV = -2150.094040
+Eval   61: OFV = -2152.327863
+Eval   62: OFV = -2160.962237
+Eval   63: OFV = -2162.739703
+Eval   64: OFV = -2164.405365
+Eval   65: OFV = -2166.266297
+Eval   66: OFV = -2169.384428
+Eval   67: OFV = -2170.961877
+Eval   68: OFV = -2171.327624
+Eval   69: OFV = -2171.409729
+Eval   70: OFV = -2171.692465
+Eval   71: OFV = -2172.666538
+Eval   72: OFV = -2174.960152
+Eval   73: OFV = -2178.086916
+Eval   74: OFV = -2179.744602
+Eval   75: OFV = -2180.046515
+Eval   76: OFV = -2180.113710
+Eval   79: OFV = -2180.113746
+Eval   85: OFV = -2180.113950
+NLopt finished: XtolReached
+Final OFV = -2179.889980
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: YES
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -2179.8900
+AIC:  -2165.8900
+BIC:  -2133.0977
+
+Subjects: 100  Observations: 800  Parameters: 7
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 4.443945     0.072257        1.6
+TVV                 45.714753     0.875064        1.9
+TVKA                 0.792905     0.023916        3.0
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.066736  (CV% = 25.8)  SE = 0.005135
+  OMEGA(2,2) = 0.081966  (CV% = 28.6)  SE = 0.006830
+  OMEGA(3,3) = 0.222970  (CV% = 47.2)  SE = 0.018761
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.201407  SE = 0.005618
+============================================================
+
+Residuals written to 1cpt_oral-sdtab.csv
+Estimates written to 1cpt_oral-fit.yaml
+Elapsed estimation time: 8.836s
+Timing written to 1cpt_oral-timing.txt
+
+Fit completed!
+OFV: -2179.8900
+Elapsed: 8.836s
+  TVCL = 4.443945
+  TVV = 45.714753
+  TVKA = 0.792905

@@ -1,0 +1,78 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -1128.573
+[ Info: Evaluation 8: OFV = -1151.307
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+┌ Warning: Verbosity toggle: dt_NaN 
+│  Automatic dt set the starting dt as NaN, causing instability. Exiting.
+└ @ OrdinaryDiffEqCore ~/.julia/packages/OrdinaryDiffEqCore/PPdLO/src/solve.jl:910
+┌ Warning: Verbosity toggle: dt_NaN 
+│  NaN dt detected. Likely a NaN value in the state, parameters, or derivative value caused this outcome.
+└ @ SciMLBase ~/.julia/packages/SciMLBase/O1HPI/src/integrator_interface.jl:671
+[ Info: FOCE optimization converged in 43 evaluations (691.4 s, |∇|∞ = 5.03e+02)
+[ Info: Final OFV = -1151.307
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: MMOral
+============================================================
+  Method:       FOCE-I (eta-epsilon interaction)
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -1151.307
+  AIC:          -1135.307
+  BIC:          -1108.921
+  Subjects:     100
+  Observations: 200
+  Parameters:   8
+  Iterations:   43
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVVMAX                   5.342      0.1262       2.4%
+    TVKM                     9.903      0.1288       1.3%
+    TVV                      15.94     0.04201       0.3%
+    TVKA                      2.07     0.06518       3.1%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.2176
+    OMEGA(2,2) = 0.1565
+
+  SIGMA:
+    SIGMA(1) = 0.06232
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_mm_oral_medium_sparse/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 728.96s

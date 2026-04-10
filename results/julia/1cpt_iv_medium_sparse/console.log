@@ -1,0 +1,61 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = 6.008
+[ Info: Evaluation 6: OFV = -53.254
+[ Info: Evaluation 7: OFV = -208.310
+[ Info: Evaluation 12: OFV = -209.334
+[ Info: Evaluation 16: OFV = -224.547
+[ Info: Evaluation 20: OFV = -224.640
+[ Info: Evaluation 21: OFV = -224.864
+[ Info: Evaluation 25: OFV = -225.210
+[ Info: Evaluation 28: OFV = -230.765
+[ Info: Evaluation 32: OFV = -231.289
+[ Info: Evaluation 35: OFV = -231.867
+[ Info: Evaluation 40: OFV = -231.872
+[ Info: Evaluation 41: OFV = -231.878
+[ Info: Evaluation 50: OFV = -231.983
+[ Info: Evaluation 51: OFV = -232.133
+[ Info: Evaluation 54: OFV = -232.251
+[ Info: Evaluation 55: OFV = -232.321
+[ Info: Evaluation 60: OFV = -232.331
+[ Info: Evaluation 70: OFV = -232.371
+[ Info: Evaluation 71: OFV = -232.413
+[ Info: FOCE optimization max iterations reached in 3500 evaluations (56.4 s, |∇|∞ = 1.19e+01)
+[ Info: Final OFV = -232.413
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -232.413
+  AIC:          -220.413
+  BIC:          -200.623
+  Subjects:     100
+  Observations: 200
+  Parameters:   6
+  Iterations:   3500
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.737     0.03757       0.8%
+    TVV                      44.29     0.04469       0.1%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.092
+    OMEGA(2,2) = 0.09025
+
+  SIGMA:
+    SIGMA(1) = 0.03833
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_iv_medium_sparse/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 64.24s

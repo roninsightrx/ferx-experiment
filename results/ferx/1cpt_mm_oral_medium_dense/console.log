@@ -1,0 +1,12 @@
+Model: 1cpt_mm_oral
+Data:  100 subjects, 800 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_mm_oral_medium_dense.csv
+Starting FOCEI estimation...
+  100 subjects, 800 observations
+  4 thetas, 2 etas, 1 sigmas
+Starting NLopt Lbfgs optimization (7 parameters)...
+Eval    1: OFV = 4034.202545
+Eval    2: OFV = 3166.177684
+Eval    3: OFV = 171.049668
+Eval    5: OFV = 140.446690
+Eval    6: OFV = -320.397435
+Eval   11: OFV = -379.443792

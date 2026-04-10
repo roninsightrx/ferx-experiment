@@ -1,0 +1,33 @@
+# One-compartment oral PK with Michaelis-Menten (saturable) elimination
+# Requires ODE solver
+
+model MMOral
+
+  [parameters]
+    theta TVVMAX(4.0, 0.1, 50.0)
+    theta TVKM(6.0, 0.1, 100.0)
+    theta TVV(12.0, 1.0, 200.0)
+    theta TVKA(1.5, 0.05, 20.0)
+
+    omega ETA_VMAX ~ 0.15
+    omega ETA_V    ~ 0.10
+
+    sigma PROP_ERR ~ 0.04
+
+  [individual_parameters]
+    VMAX = TVVMAX * exp(ETA_VMAX)
+    KM   = TVKM
+    V    = TVV * exp(ETA_V)
+    KA   = TVKA
+
+  [structural_model]
+    ode(obs_cmt=central, states=[depot, central])
+
+  [odes]
+    d/dt(depot)   = -KA * depot
+    d/dt(central) = KA * depot / V - VMAX * central / (KM + central)
+
+  [error_model]
+    DV ~ proportional(PROP_ERR)
+
+end

@@ -1,0 +1,57 @@
+model:
+  converged: false
+  method: FOCE
+
+objective_function:
+  ofv: -195.047266
+  aic: -177.047266
+  bic: -149.370702
+
+data:
+  n_subjects: 20
+  n_observations: 160
+  n_parameters: 9
+
+theta:
+  TVCL:
+    estimate: 4.793790
+    se: 0.199145
+    rse_pct: 4.15
+  TVV1:
+    estimate: 18.445099
+    se: 0.652090
+    rse_pct: 3.54
+  TVQ:
+    estimate: 3.039410
+    se: 0.141020
+    rse_pct: 4.64
+  TVV2:
+    estimate: 27.539389
+    se: 2.398490
+    rse_pct: 8.71
+
+omega:
+  omega_11:
+    variance: 0.123183
+    cv_pct: 35.10
+    se: 0.020619
+  omega_22:
+    variance: 0.041182
+    cv_pct: 20.29
+    se: 0.008757
+  omega_33:
+    variance: 0.003144
+    cv_pct: 5.61
+    se: 0.002884
+  omega_44:
+    variance: 0.204075
+    cv_pct: 45.17
+    se: 0.053551
+
+sigma:
+  sigma_1:
+    estimate: 0.200010
+    se: 0.011647
+
+warnings:
+  - "Outer optimization did not converge"

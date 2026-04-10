@@ -1,0 +1,88 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -11.432
+[ Info: Evaluation 6: OFV = -12.169
+[ Info: Evaluation 7: OFV = -46.067
+[ Info: Evaluation 10: OFV = -48.929
+[ Info: Evaluation 14: OFV = -54.928
+[ Info: Evaluation 18: OFV = -55.588
+[ Info: Evaluation 22: OFV = -56.172
+[ Info: Evaluation 26: OFV = -58.747
+[ Info: Evaluation 30: OFV = -60.244
+[ Info: Evaluation 35: OFV = -60.487
+[ Info: Evaluation 39: OFV = -60.994
+[ Info: Evaluation 44: OFV = -61.172
+[ Info: Evaluation 48: OFV = -62.530
+[ Info: Evaluation 51: OFV = -65.784
+[ Info: Evaluation 54: OFV = -66.354
+[ Info: Evaluation 57: OFV = -67.796
+[ Info: Evaluation 60: OFV = -68.059
+[ Info: Evaluation 63: OFV = -69.240
+[ Info: Evaluation 66: OFV = -69.347
+[ Info: Evaluation 67: OFV = -69.365
+[ Info: Evaluation 70: OFV = -70.730
+[ Info: Evaluation 73: OFV = -71.614
+[ Info: Evaluation 77: OFV = -71.807
+[ Info: Evaluation 82: OFV = -71.867
+[ Info: Evaluation 88: OFV = -71.872
+[ Info: Evaluation 94: OFV = -71.879
+[ Info: Evaluation 100: OFV = -71.886
+[ Info: Evaluation 106: OFV = -71.894
+[ Info: Evaluation 113: OFV = -71.894
+[ Info: Evaluation 130: OFV = -72.377
+[ Info: Evaluation 134: OFV = -75.687
+[ Info: Evaluation 138: OFV = -76.365
+[ Info: Evaluation 142: OFV = -77.811
+[ Info: Evaluation 146: OFV = -78.523
+[ Info: Evaluation 150: OFV = -78.568
+[ Info: Evaluation 151: OFV = -78.601
+[ Info: Evaluation 155: OFV = -78.736
+[ Info: Evaluation 160: OFV = -78.866
+[ Info: Evaluation 166: OFV = -78.866
+[ Info: Evaluation 167: OFV = -78.867
+[ Info: Evaluation 176: OFV = -78.914
+[ Info: Evaluation 193: OFV = -78.933
+[ Info: Evaluation 194: OFV = -78.933
+[ Info: FOCE optimization max iterations reached in 8000 evaluations (62.3 s, |∇|∞ = 1.26e+01)
+[ Info: Final OFV = -78.933
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: TwoCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -78.933
+  AIC:          -48.933
+  BIC:          -23.600
+  Subjects:     20
+  Observations: 40
+  Parameters:   15
+  Iterations:   8000
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     3.375      0.1008       3.0%
+    TVV1                      23.5     0.05888       0.3%
+    TVQ                       1.36      0.2999      22.1%
+    TVV2                     206.8      0.7249       0.4%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.005733
+    OMEGA(2,2) = 0.0872
+    OMEGA(3,3) = 0.4137
+    OMEGA(4,4) = 1.75
+
+  SIGMA:
+    SIGMA(1) = 0.004833
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/2cpt_iv_small_sparse/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 73.09s

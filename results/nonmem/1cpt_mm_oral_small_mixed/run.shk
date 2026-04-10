@@ -1,0 +1,13 @@
+TABLE NO.     1: First Order Conditional Estimation with Interaction: Problem=1 Subproblem=0 Superproblem1=0 Iteration1=0 Superproblem2=0 Iteration2=0
+TYPE          SUBPOP       ETA(1)       ETA(2)
+            1            1  2.12192E-02 -1.04410E-02
+            2            1  2.86123E-02  4.23513E-02
+            3            1  4.58323E-01  8.05270E-01
+            4            1  2.53726E+01  1.98755E+01
+            5            1  4.01953E+00  0.00000E+00
+            6            1  2.63697E+01  2.19332E+01
+            7            1  2.00000E+01  2.00000E+01
+            8            1  4.43074E+01  3.58006E+01
+            9            1  4.57858E+01  3.90557E+01
+           10            1  7.87749E+00  0.00000E+00
+           11            1  3.53671E+01  3.97575E+01

@@ -1,0 +1,70 @@
+Model: 1cpt_oral
+Data:  100 subjects, 200 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_oral_medium_sparse.csv
+Starting FOCE estimation...
+  100 subjects, 200 observations
+  3 thetas, 3 etas, 1 sigmas
+Starting NLopt Slsqp optimization (7 parameters)...
+Eval    1: OFV = -430.972089
+Eval    5: OFV = -481.553988
+Eval    6: OFV = -481.554043
+Eval    9: OFV = -505.175448
+Eval   10: OFV = -505.175500
+Eval   13: OFV = -518.498258
+Eval   17: OFV = -528.121338
+Eval   18: OFV = -528.121348
+Eval   22: OFV = -528.187884
+Eval   23: OFV = -528.189274
+Eval   51: OFV = -528.235189
+Eval   52: OFV = -528.474125
+Eval   71: OFV = -528.476444
+Eval 1010: OFV = -528.477971
+NLopt finished: MaxEvalReached
+Final OFV = -528.463325
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: NO
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -528.4633
+AIC:  -514.4633
+BIC:  -491.3751
+
+Subjects: 100  Observations: 200  Parameters: 7
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 4.672154     0.142468        3.0
+TVV                 50.052093     2.468387        4.9
+TVKA                 0.720184     0.051514        7.2
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.081980  (CV% = 28.6)  SE = 0.008278
+  OMEGA(2,2) = 0.051075  (CV% = 22.6)  SE = 0.007622
+  OMEGA(3,3) = 0.054304  (CV% = 23.3)  SE = 0.012414
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.263353  SE = 0.023228
+
+--- Warnings ---
+  * Outer optimization did not converge
+============================================================
+
+Residuals written to 1cpt_oral-sdtab.csv
+Estimates written to 1cpt_oral-fit.yaml
+Elapsed estimation time: 45.520s
+Timing written to 1cpt_oral-timing.txt
+
+Fit completed!
+OFV: -528.4633
+Elapsed: 45.520s
+  TVCL = 4.672154
+  TVV = 50.052093
+  TVKA = 0.720184

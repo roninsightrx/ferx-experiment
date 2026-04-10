@@ -1,0 +1,86 @@
+Model: 1cpt_iv
+Data:  20 subjects, 160 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/1cpt_iv_small_dense.csv
+Starting FOCE estimation...
+  20 subjects, 160 observations
+  2 thetas, 2 etas, 1 sigmas
+Starting NLopt Slsqp optimization (5 parameters)...
+Eval    1: OFV = 273.607074
+Eval    3: OFV = 144.088329
+Eval    4: OFV = 43.322026
+Eval    5: OFV = -31.351734
+Eval   11: OFV = -87.825803
+Eval   15: OFV = -91.338107
+Eval   16: OFV = -91.338183
+Eval   18: OFV = -94.764435
+Eval   21: OFV = -101.280942
+Eval   24: OFV = -102.883816
+Eval   36: OFV = -124.153544
+Eval   37: OFV = -124.153654
+Eval   39: OFV = -124.890439
+Eval   40: OFV = -124.893981
+Eval   59: OFV = -124.895066
+Eval   71: OFV = -124.895089
+Eval  126: OFV = -124.907629
+Eval  552: OFV = -124.908059
+Eval  553: OFV = -124.916241
+Eval  554: OFV = -124.926683
+Eval  555: OFV = -124.926702
+Eval  559: OFV = -124.927226
+Eval  560: OFV = -124.927389
+Eval  571: OFV = -124.927950
+Eval  580: OFV = -124.928435
+Eval  591: OFV = -124.928805
+Eval  603: OFV = -124.929051
+Eval  615: OFV = -124.929199
+Eval  625: OFV = -124.929268
+Eval  637: OFV = -124.929284
+Eval  724: OFV = -124.931049
+Eval  741: OFV = -124.932469
+Eval 1097: OFV = -124.934833
+NLopt finished: MaxEvalReached
+Final OFV = -124.926611
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: NO
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -124.9266
+AIC:  -114.9266
+BIC:  -99.5507
+
+Subjects: 20  Observations: 160  Parameters: 5
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 5.378570     0.200085        3.7
+TVV                 87.029568     0.564771        0.6
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.048331  (CV% = 22.0)  SE = 0.010500
+  OMEGA(2,2) = 0.473632  (CV% = 68.8)  SE = 0.087675
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.461248  SE = 0.022736
+
+--- Warnings ---
+  * Outer optimization did not converge
+============================================================
+
+Residuals written to 1cpt_iv-sdtab.csv
+Estimates written to 1cpt_iv-fit.yaml
+Elapsed estimation time: 6.322s
+Timing written to 1cpt_iv-timing.txt
+
+Fit completed!
+OFV: -124.9266
+Elapsed: 6.322s
+  TVCL = 5.378570
+  TVV = 87.029568

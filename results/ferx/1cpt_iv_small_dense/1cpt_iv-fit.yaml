@@ -1,0 +1,41 @@
+model:
+  converged: false
+  method: FOCE
+
+objective_function:
+  ofv: -124.926611
+  aic: -114.926611
+  bic: -99.550742
+
+data:
+  n_subjects: 20
+  n_observations: 160
+  n_parameters: 5
+
+theta:
+  TVCL:
+    estimate: 5.378570
+    se: 0.200085
+    rse_pct: 3.72
+  TVV:
+    estimate: 87.029568
+    se: 0.564771
+    rse_pct: 0.65
+
+omega:
+  omega_11:
+    variance: 0.048331
+    cv_pct: 21.98
+    se: 0.010500
+  omega_22:
+    variance: 0.473632
+    cv_pct: 68.82
+    se: 0.087675
+
+sigma:
+  sigma_1:
+    estimate: 0.461248
+    se: 0.022736
+
+warnings:
+  - "Outer optimization did not converge"

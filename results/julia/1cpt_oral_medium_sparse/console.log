@@ -1,0 +1,59 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -430.968
+[ Info: Evaluation 6: OFV = -479.151
+[ Info: Evaluation 10: OFV = -507.367
+[ Info: Evaluation 14: OFV = -515.643
+[ Info: Evaluation 18: OFV = -519.570
+[ Info: Evaluation 22: OFV = -523.884
+[ Info: Evaluation 26: OFV = -527.667
+[ Info: Evaluation 42: OFV = -528.428
+[ Info: Evaluation 45: OFV = -530.248
+[ Info: Evaluation 49: OFV = -530.858
+[ Info: Evaluation 52: OFV = -534.998
+[ Info: Evaluation 56: OFV = -535.416
+[ Info: Evaluation 59: OFV = -536.047
+[ Info: Evaluation 63: OFV = -536.057
+[ Info: Evaluation 64: OFV = -536.070
+[ Info: Evaluation 83: OFV = -536.079
+[ Info: FOCE optimization max iterations reached in 5500 evaluations (97.0 s, |∇|∞ = 1.64e+01)
+[ Info: Final OFV = -536.079
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -536.079
+  AIC:          -516.079
+  BIC:          -483.096
+  Subjects:     100
+  Observations: 200
+  Parameters:   10
+  Iterations:   5500
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.615     0.05019       1.1%
+    TVV                      47.02     0.07525       0.2%
+    TVKA                    0.6673      0.1047      15.7%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.07605
+    OMEGA(2,2) = 0.2449
+    OMEGA(3,3) = 0.3516
+
+  SIGMA:
+    SIGMA(1) = 0.05119
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_oral_medium_sparse/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 115.55s

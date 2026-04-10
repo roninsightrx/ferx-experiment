@@ -1,0 +1,60 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -1325.472
+[ Info: Evaluation 5: OFV = -1724.328
+[ Info: Evaluation 6: OFV = -1961.116
+[ Info: Evaluation 10: OFV = -2020.843
+[ Info: Evaluation 14: OFV = -2068.728
+[ Info: Evaluation 18: OFV = -2081.765
+[ Info: Evaluation 22: OFV = -2088.965
+[ Info: Evaluation 26: OFV = -2112.657
+[ Info: Evaluation 30: OFV = -2140.534
+[ Info: Evaluation 34: OFV = -2151.481
+[ Info: Evaluation 38: OFV = -2158.573
+[ Info: Evaluation 42: OFV = -2159.593
+[ Info: Evaluation 47: OFV = -2159.639
+[ Info: Evaluation 50: OFV = -2165.061
+[ Info: Evaluation 52: OFV = -2168.117
+[ Info: Evaluation 53: OFV = -2170.250
+[ Info: Evaluation 54: OFV = -2175.307
+[ Info: Evaluation 55: OFV = -2179.586
+[ Info: Evaluation 56: OFV = -2180.599
+[ Info: Evaluation 67: OFV = -2180.599
+[ Info: FOCE optimization converged in 68 evaluations (4.9 s, |∇|∞ = 5.10e+00)
+[ Info: Final OFV = -2180.599
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptOral
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -2180.599
+  AIC:          -2160.599
+  BIC:          -2113.753
+  Subjects:     100
+  Observations: 800
+  Parameters:   10
+  Iterations:   68
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.466     0.02514       0.6%
+    TVV                      45.95     0.02813       0.1%
+    TVKA                    0.7961     0.04419       5.6%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.0665
+    OMEGA(2,2) = 0.08067
+    OMEGA(3,3) = 0.2267
+
+  SIGMA:
+    SIGMA(1) = 0.04084
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_oral_medium_dense/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 23.82s

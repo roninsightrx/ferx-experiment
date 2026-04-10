@@ -1,0 +1,95 @@
+Loading required package: nlmixr2data
+Fitting 1cpt_iv with nlmixr2 FOCEI (1 thread(s))...
+Compiling model...
+rxode2 3.0.4 using 5 threads (see ?getRxThreads)
+  no cache: create with `rxCreateCache()`
+── nlmixr² FOCEi (outer: nlminb) ──
+
+           OBJF      AIC     BIC Log-likelihood
+FOCEi -1007.771 472.5309 495.954      -231.2654
+
+── Time (sec $time): ──
+
+           setup table compress    other
+elapsed 0.003157  0.12    0.006 4.768843
+
+── Population Parameters ($parFixed or $parFixedDf): ──
+
+         Est. Back-transformed BSV(CV%) Shrink(SD)%
+lcl      2.01              7.5     38.0      19.4% 
+lv       4.32               75     38.0      21.2% 
+prop.sd 0.245            0.245                     
+ 
+  No correlations in between subject variability (BSV) matrix
+  Full BSV covariance ($omega) or correlation ($omegaR; diagonals=SDs) 
+  Distribution stats (mean/skewness/kurtosis/p-value) available in $shrink 
+  Information about run found ($runInfo):
+   • initial ETAs were nudged; (can control by foceiControl(etaNudge=., etaNudge2=)) 
+  Censoring ($censInformation): No censoring
+  Minimization message ($message):  
+    Posthoc prediction with provided THETAs 
+
+── Fit Data (object is a modified tibble): ──
+# A tibble: 800 × 18
+  ID     TIME    DV  PRED    RES   WRES IPRED   IRES  IWRES CPRED   CRES  CWRES
+  <fct> <dbl> <dbl> <dbl>  <dbl>  <dbl> <dbl>  <dbl>  <dbl> <dbl>  <dbl>  <dbl>
+1 1      0.25  1.52  1.30  0.216  0.382  1.98 -0.466 -0.959  1.15 0.369  0.428 
+2 1      0.5   1.16  1.27 -0.108 -0.199  1.94 -0.775 -1.63   1.12 0.0429 0.0518
+3 1      1     1.59  1.21  0.383  0.768  1.85 -0.257 -0.568  1.06 0.528  0.690 
+# ℹ 797 more rows
+# ℹ 6 more variables: eta.cl <dbl>, eta.v <dbl>, cl <dbl>, v <dbl>, tad <dbl>,
+#   dosenum <dbl>
+Compilation: 5.04s
+Starting estimation...
+ℹ parameter labels from comments are typically ignored in non-interactive mode
+ℹ Need to run with the source intact to parse comments
+Key: U: Unscaled Parameters; X: Back-transformed parameters; G: Gill difference gradient approximation
+F: Forward difference gradient approximation
+C: Central difference gradient approximation
+M: Mixed forward and central difference gradient approximation
+Unscaled parameters for Omegas=chol(solve(omega));
+Diagonals are transformed, as specified by foceiControl(diagXform=)
+|-----+---------------+-----------+-----------+-----------+-----------|
+|    #| Objective Fun |       lcl |        lv |   prop.sd |        o1 |
+|.....................|        o2 |...........|...........|...........|
+|-----+---------------+-----------+-----------+-----------+-----------|
+|    5|    -2170.8103 |   -0.4783 |     1.049 |    -1.382 |  -0.02797 |
+|.....................|  -0.03009 |...........|...........|...........|
+|    U|    -2170.8103 |     1.667 |     4.367 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|    X|    -2170.8103 |     5.298 |     78.81 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|    F| Forward Diff. |    -1365. |     2247. |    -126.3 |     429.4 |
+|.....................|     237.7 |...........|...........|...........|
+|-----+---------------+-----------+-----------+-----------+-----------|
+|   10|    -2148.2230 |   -0.4779 |     1.049 |    -1.382 |  -0.02810 |
+|.....................|  -0.03016 |...........|...........|...........|
+|    U|     -2148.223 |     1.668 |     4.366 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|    X|     -2148.223 |     5.300 |     78.75 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|   15|    -2170.8101 |   -0.4783 |     1.049 |    -1.382 |  -0.02797 |
+|.....................|  -0.03009 |...........|...........|...........|
+|    U|    -2170.8101 |     1.667 |     4.367 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|    X|    -2170.8101 |     5.298 |     78.81 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|   20|    -2170.8103 |   -0.4783 |     1.049 |    -1.382 |  -0.02797 |
+|.....................|  -0.03009 |...........|...........|...........|
+|    U|    -2170.8103 |     1.667 |     4.367 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+|    X|    -2170.8103 |     5.298 |     78.81 |    0.1982 |     1.821 |
+|.....................|     1.819 |...........|...........|...........|
+calculating covariance matrix
+[====|====|====|====|====|====|====|====|====|====] 0:00:00 
+done
+→ Calculating residuals/tables
+✔ done
+→ compress origData in nlmixr2 object, save 37936
+→ compress parHistData in nlmixr2 object, save 3904
+
+Results written to /work/output/
+  OFV: -2170.8103
+  Runtime: 1.29s
+  TVCL = 5.298243
+  TVV = 78.805130

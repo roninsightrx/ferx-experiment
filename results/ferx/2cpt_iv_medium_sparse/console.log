@@ -1,0 +1,80 @@
+Model: 2cpt_iv
+Data:  100 subjects, 200 observations from /Users/ronkeizer/git/insightrx/ferx-experiment/data/2cpt_iv_medium_sparse.csv
+Starting FOCE estimation...
+  100 subjects, 200 observations
+  4 thetas, 4 etas, 1 sigmas
+Starting NLopt Slsqp optimization (9 parameters)...
+Eval    1: OFV = -39.647414
+Eval    5: OFV = -146.017671
+Eval    9: OFV = -193.943975
+Eval   13: OFV = -202.100818
+Eval   19: OFV = -202.501381
+Eval   25: OFV = -205.135445
+Eval   29: OFV = -208.662061
+Eval   33: OFV = -225.757263
+Eval   36: OFV = -229.192603
+Eval   41: OFV = -229.380946
+Eval   45: OFV = -233.221743
+Eval   50: OFV = -233.271962
+Eval   55: OFV = -233.550494
+Eval   62: OFV = -233.553129
+Eval   64: OFV = -233.566246
+Eval   82: OFV = -233.568364
+Eval  641: OFV = -233.724245
+Eval  656: OFV = -234.543816
+Eval  657: OFV = -234.543834
+Eval  668: OFV = -234.551745
+Eval  687: OFV = -234.571667
+NLopt finished: MaxEvalReached
+Final OFV = -234.543685
+Computing covariance matrix...
+  Covariance step successful
+
+============================================================
+NONLINEAR MIXED EFFECTS MODEL ESTIMATION
+============================================================
+
+Converged: NO
+Estimation method: FOCE
+Iterations: 0
+
+--- Objective Function ---
+OFV:  -234.5437
+AIC:  -216.5437
+BIC:  -186.8588
+
+Subjects: 100  Observations: 200  Parameters: 9
+
+--- THETA Estimates ---
+Parameter            Estimate           SE       %RSE
+----------------------------------------------------
+TVCL                 4.542374     0.158939        3.5
+TVV1                22.338483     0.674339        3.0
+TVQ                  1.610961     0.208502       12.9
+TVV2                21.382211     4.301499       20.1
+
+--- OMEGA Estimates (variances) ---
+  OMEGA(1,1) = 0.070037  (CV% = 26.5)  SE = 0.006068
+  OMEGA(2,2) = 0.080992  (CV% = 28.5)  SE = 0.008524
+  OMEGA(3,3) = 0.016905  (CV% = 13.0)  SE = 0.011609
+  OMEGA(4,4) = 0.090834  (CV% = 30.1)  SE = 0.053970
+
+--- SIGMA Estimates ---
+  SIGMA(1) = 0.172586  SE = 0.021230
+
+--- Warnings ---
+  * Outer optimization did not converge
+============================================================
+
+Residuals written to 2cpt_iv-sdtab.csv
+Estimates written to 2cpt_iv-fit.yaml
+Elapsed estimation time: 185.554s
+Timing written to 2cpt_iv-timing.txt
+
+Fit completed!
+OFV: -234.5437
+Elapsed: 185.554s
+  TVCL = 4.542374
+  TVV1 = 22.338483
+  TVQ = 1.610961
+  TVV2 = 21.382211

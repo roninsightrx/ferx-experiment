@@ -1,0 +1,66 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -286.358
+[ Info: Evaluation 7: OFV = -855.159
+[ Info: Evaluation 11: OFV = -880.508
+[ Info: Evaluation 16: OFV = -882.051
+[ Info: Evaluation 20: OFV = -895.386
+[ Info: Evaluation 24: OFV = -909.011
+[ Info: Evaluation 28: OFV = -919.713
+[ Info: Evaluation 32: OFV = -939.158
+[ Info: Evaluation 36: OFV = -945.688
+[ Info: Evaluation 40: OFV = -950.433
+[ Info: Evaluation 44: OFV = -953.287
+[ Info: Evaluation 48: OFV = -962.067
+[ Info: Evaluation 52: OFV = -976.614
+[ Info: Evaluation 56: OFV = -979.062
+[ Info: Evaluation 60: OFV = -979.649
+[ Info: Evaluation 63: OFV = -985.301
+[ Info: Evaluation 67: OFV = -989.979
+[ Info: Evaluation 70: OFV = -994.814
+[ Info: Evaluation 72: OFV = -1010.025
+[ Info: Evaluation 74: OFV = -1013.701
+[ Info: Evaluation 76: OFV = -1015.732
+[ Info: Evaluation 78: OFV = -1016.032
+[ Info: Evaluation 81: OFV = -1016.241
+[ Info: Evaluation 84: OFV = -1016.283
+[ Info: FOCE optimization converged in 97 evaluations (7.7 s, |∇|∞ = 2.12e+00)
+[ Info: Final OFV = -1016.283
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: TwoCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: SUCCESSFUL
+  OFV (-2LL):   -1016.283
+  AIC:          -986.283
+  BIC:          -916.014
+  Subjects:     100
+  Observations: 800
+  Parameters:   15
+  Iterations:   97
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.827     0.02989       0.6%
+    TVV1                     19.88     0.02667       0.1%
+    TVQ                      2.597     0.04277       1.6%
+    TVV2                     36.47     0.08033       0.2%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.1101
+    OMEGA(2,2) = 0.08124
+    OMEGA(3,3) = 0.1064
+    OMEGA(4,4) = 0.1181
+
+  SIGMA:
+    SIGMA(1) = 0.03653
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/2cpt_iv_medium_dense/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 18.72s

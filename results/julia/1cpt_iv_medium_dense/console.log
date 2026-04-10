@@ -1,0 +1,116 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -229.300
+[ Info: Evaluation 7: OFV = -903.135
+[ Info: Evaluation 8: OFV = -1095.923
+[ Info: Evaluation 13: OFV = -1098.904
+[ Info: Evaluation 16: OFV = -1112.716
+[ Info: Evaluation 20: OFV = -1120.101
+[ Info: Evaluation 24: OFV = -1122.521
+[ Info: Evaluation 28: OFV = -1126.359
+[ Info: Evaluation 32: OFV = -1139.364
+[ Info: Evaluation 34: OFV = -1139.649
+[ Info: Evaluation 35: OFV = -1140.328
+[ Info: Evaluation 38: OFV = -1140.433
+[ Info: Evaluation 39: OFV = -1140.458
+[ Info: Evaluation 42: OFV = -1140.496
+[ Info: Evaluation 43: OFV = -1140.534
+[ Info: Evaluation 46: OFV = -1140.543
+[ Info: Evaluation 47: OFV = -1140.589
+[ Info: Evaluation 51: OFV = -1140.605
+[ Info: Evaluation 52: OFV = -1140.644
+[ Info: Evaluation 56: OFV = -1140.665
+[ Info: Evaluation 62: OFV = -1140.688
+[ Info: Evaluation 67: OFV = -1140.700
+[ Info: Evaluation 73: OFV = -1140.708
+[ Info: Evaluation 79: OFV = -1140.711
+[ Info: Evaluation 80: OFV = -1140.712
+[ Info: Evaluation 86: OFV = -1140.714
+[ Info: Evaluation 87: OFV = -1140.715
+[ Info: Evaluation 94: OFV = -1140.716
+[ Info: Evaluation 95: OFV = -1140.717
+[ Info: Evaluation 103: OFV = -1140.718
+[ Info: Evaluation 113: OFV = -1140.719
+[ Info: Evaluation 122: OFV = -1140.719
+[ Info: Evaluation 134: OFV = -1140.720
+[ Info: Evaluation 145: OFV = -1140.720
+[ Info: Evaluation 157: OFV = -1140.720
+[ Info: Evaluation 169: OFV = -1140.720
+[ Info: Evaluation 181: OFV = -1140.720
+[ Info: Evaluation 193: OFV = -1140.720
+[ Info: Evaluation 205: OFV = -1140.720
+[ Info: Evaluation 217: OFV = -1140.720
+[ Info: Evaluation 229: OFV = -1140.720
+[ Info: Evaluation 241: OFV = -1140.720
+[ Info: Evaluation 253: OFV = -1140.720
+[ Info: Evaluation 265: OFV = -1140.720
+[ Info: Evaluation 277: OFV = -1140.720
+[ Info: Evaluation 289: OFV = -1140.720
+[ Info: Evaluation 301: OFV = -1140.720
+[ Info: Evaluation 313: OFV = -1140.720
+[ Info: Evaluation 325: OFV = -1140.720
+[ Info: Evaluation 337: OFV = -1140.720
+[ Info: Evaluation 349: OFV = -1140.720
+[ Info: Evaluation 361: OFV = -1140.720
+[ Info: Evaluation 373: OFV = -1140.720
+[ Info: Evaluation 385: OFV = -1140.720
+[ Info: Evaluation 397: OFV = -1140.720
+[ Info: Evaluation 409: OFV = -1140.720
+[ Info: Evaluation 421: OFV = -1140.720
+[ Info: Evaluation 433: OFV = -1140.720
+[ Info: Evaluation 445: OFV = -1140.720
+[ Info: Evaluation 457: OFV = -1140.720
+[ Info: Evaluation 469: OFV = -1140.720
+[ Info: Evaluation 481: OFV = -1140.720
+[ Info: Evaluation 1118: OFV = -1140.720
+[ Info: Evaluation 1130: OFV = -1140.720
+[ Info: Evaluation 1142: OFV = -1140.720
+[ Info: Evaluation 1154: OFV = -1140.720
+[ Info: Evaluation 1166: OFV = -1140.720
+[ Info: Evaluation 1527: OFV = -1140.720
+[ Info: Evaluation 1539: OFV = -1140.720
+[ Info: Evaluation 1744: OFV = -1140.720
+[ Info: Evaluation 1829: OFV = -1140.720
+[ Info: Evaluation 1841: OFV = -1140.720
+[ Info: Evaluation 1878: OFV = -1140.720
+[ Info: Evaluation 1890: OFV = -1140.720
+[ Info: Evaluation 1916: OFV = -1140.720
+[ Info: FOCE optimization max iterations reached in 3500 evaluations (120.1 s, |∇|∞ = 2.61e+01)
+[ Info: Final OFV = -1140.720
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: OneCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -1140.720
+  AIC:          -1128.720
+  BIC:          -1100.613
+  Subjects:     100
+  Observations: 800
+  Parameters:   6
+  Iterations:   3500
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.998      0.0271       0.5%
+    TVV                      47.15     0.02595       0.1%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.09517
+    OMEGA(2,2) = 0.0898
+
+  SIGMA:
+    SIGMA(1) = 0.04159
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/1cpt_iv_medium_dense/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 128.31s

@@ -1,0 +1,24 @@
+$PK 
+  TVVMAX = THETA(1) 
+  TVKM   = THETA(2) 
+  TVV    = THETA(3) 
+  TVKA   = THETA(4) 
+  VMAX   = TVVMAX * EXP(ETA(1)) 
+  KM     = TVKM 
+  V      = TVV * EXP(ETA(2)) 
+  KA     = TVKA 
+  S2     = V 
+$DES 
+  DADT(1) = -KA * A(1) 
+  CP      = A(2) / V 
+  DADT(2) = KA * A(1) - VMAX * CP / (KM + CP) 
+$ERROR 
+  CPOBS = A(2) / V 
+  IPRED = CPOBS 
+  W     = IPRED * THETA(5) 
+  IF (W.EQ.0) W = 1 
+  IRES  = DV - IPRED 
+  IWRE  = IRES / W 
+  Y     = IPRED + W * EPS(1) 
+$TABLE ID TIME DV PRED IPRED CWRES IWRE ETA1 ETA2 
+       NOPRINT ONEHEADER FILE=sdtab 

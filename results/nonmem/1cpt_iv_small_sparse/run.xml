@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="ASCII"?>
+<!DOCTYPE nm:output SYSTEM "output.dtd">
+<nm:output
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://namespaces.oreilly.com/xmlnut/address output.xsd"
+xmlns:nm="http://namespaces.oreilly.com/xmlnut/address"
+>
+<nm:start_datetime>2026-04-10T04:24:09.733</nm:start_datetime>
+<nm:control_stream><![CDATA[
+$PROBLEM 1-compartment IV bolus PK model
+$INPUT ID TIME AMT DV EVID MDV CMT RATE
+$DATA /work/data.csv IGNORE=@
+$SUBROUTINES ADVAN1 TRANS2
+
+$PK
+  TVCL = THETA(1)
+  TVV  = THETA(2)
+  CL   = TVCL * EXP(ETA(1))
+  V    = TVV  * EXP(ETA(2))
+  S1   = V
+
+$ERROR
+  IPRED = F
+  IRES  = DV - IPRED
+  IF (IPRED.GT.0) THEN
+    IWRE = IRES / (IPRED * SQRT(SIGMA(1,1)))
+  ELSE
+    IWRE = 0
+  ENDIF
+  Y     = IPRED * (1 + EPS(1))
+
+$THETA
+  (0.1, 7.5, 100)    ; TVCL
+  (1.0, 75.0, 500)    ; TVV
+
+$OMEGA
+  0.135               ; ETA_CL
+  0.135               ; ETA_V
+
+$SIGMA
+  0.06                ; proportional error variance
+
+$ESTIMATION METHOD=1 MAXEVAL=9999 PRINT=5 NOABORT SIGDIGITS=3
+$COVARIANCE
+$TABLE ID TIME DV PRED IPRED CWRES IWRE ETA1 ETA2
+       NOPRINT ONEHEADER FILE=sdtab
+]]></nm:control_stream>
+<nm:nmtran><![CDATA[
+
+ WARNINGS AND ERRORS (IF ANY) FOR PROBLEM    1
+
+ (WARNING  2) NM-TRAN INFERS THAT THE DATA ARE POPULATION.
+
+ (WARNING  79) SIGMA IS USED ON THE RIGHT. WITH A SUBSEQUENT RUN, IF AN
+ INITIAL ESTIMATE OF A DIAGONAL BLOCK OF SIGMA IS TO BE COMPUTED BY
+ NONMEM, THAT BLOCK WILL BE SET TO AN IDENTITY MATRIX DURING THAT
+ COMPUTATION. THIS COULD LEAD TO AN ARITHMETIC EXCEPTION.*
+
+ * THE MAXIMUM NUMBER OF WARNINGS OF ONE OR MORE TYPES WAS REACHED.
+ IT IS POSSIBLE THAT SOME WARNING MESSAGES WERE SUPPRESSED.
+
+Note: Analytical 2nd Derivatives are constructed in FSUBS but are never used.
+      You may insert $ABBR DERIV2=NO after the first $PROB to save FSUBS construction and compilation time
+
+]]></nm:nmtran>
+<nm:nonmem nm:version='7.5.1'>
+<nm:license_information><![CDATA[
+License Registered to: InsightRX
+Expiration Date:    14 AUG 2026
+Current Date:       10 APR 2026
+Days until program expires : 124
+]]></nm:license_information>
+<nm:program_information><![CDATA[
+1NONLINEAR MIXED EFFECTS MODEL PROGRAM (NONMEM) VERSION 7.5.1
+ ORIGINALLY DEVELOPED BY STUART BEAL, LEWIS SHEINER, AND ALISON BOECKMANN
+ CURRENT DEVELOPERS ARE ROBERT BAUER, ICON DEVELOPMENT SOLUTIONS,
+ AND ALISON BOECKMANN. IMPLEMENTATION, EFFICIENCY, AND STANDARDIZATION
+ PERFORMED BY NOUS INFOSYSTEMS.
+]]></nm:program_information>
+<nm:problem nm:number='1' nm:subproblem='0' nm:superproblem1='0' nm:iteration1='0' nm:superproblem2='0' nm:iteration2='0'>
+<nm:problem_title>1-compartment IV bolus PK model</nm:problem_title>
+<nm:problem_information><![CDATA[
+
+ PROBLEM NO.:         1
+ 1-compartment IV bolus PK model
+0DATA CHECKOUT RUN:              NO
+ DATA SET LOCATED ON UNIT NO.:    2
+ THIS UNIT TO BE REWOUND:        NO
+ NO. OF DATA RECS IN DATA SET:       60
+ NO. OF DATA ITEMS IN DATA SET:   8
+ ID DATA ITEM IS DATA ITEM NO.:   1
+ DEP VARIABLE IS DATA ITEM NO.:   4
+ MDV DATA ITEM IS DATA ITEM NO.:  6
+0INDICES PASSED TO SUBROUTINE PRED:
+   5   2   3   8   0   0   7   0   0   0   0
+0LABELS FOR DATA ITEMS:
+ ID TIME AMT DV EVID MDV CMT RATE
+0(NONBLANK) LABELS FOR PRED-DEFINED ITEMS:
+ IPRED IWRE
+0FORMAT FOR DATA:
+ (E3.0,E5.0,E6.0,E20.0,3E2.0,E4.0)
+
+ TOT. NO. OF OBS RECS:       40
+ TOT. NO. OF INDIVIDUALS:       20
+0LENGTH OF THETA:   2
+0DEFAULT THETA BOUNDARY TEST OMITTED:    NO
+0OMEGA HAS SIMPLE DIAGONAL FORM WITH DIMENSION:   2
+0DEFAULT OMEGA BOUNDARY TEST OMITTED:    NO
+0SIGMA HAS SIMPLE DIAGONAL FORM WITH DIMENSION:   1
+0DEFAULT SIGMA BOUNDARY TEST OMITTED:    NO
+0INITIAL ESTIMATE OF THETA:
+ LOWER BOUND    INITIAL EST    UPPER BOUND
+  0.1000E+00     0.7500E+01     0.1000E+03
+  0.1000E+01     0.7500E+02     0.5000E+03
+0INITIAL ESTIMATE OF OMEGA:
+ 0.1350E+00
+ 0.0000E+00   0.1350E+00
+0INITIAL ESTIMATE OF SIGMA:
+ 0.6000E-01
+0COVARIANCE STEP OMITTED:        NO
+ EIGENVLS. PRINTED:              NO
+ SPECIAL COMPUTATION:            NO
+ COMPRESSED FORMAT:              NO
+ GRADIENT METHOD USED:     NOSLOW
+ SIGDIGITS ETAHAT (SIGLO):                  -1
+ SIGDIGITS GRADIENTS (SIGL):                -1
+ EXCLUDE COV FOR FOCE (NOFCOV):              NO
+ Cholesky Transposition of R Matrix (CHOLROFF):0
+ KNUTHSUMOFF:                                -1
+ RESUME COV ANALYSIS (RESUME):               NO
+ SIR SAMPLE SIZE (SIRSAMPLE):
+ NON-LINEARLY TRANSFORM THETAS DURING COV (THBND): 1
+ PRECONDTIONING CYCLES (PRECOND):        0
+ PRECONDTIONING TYPES (PRECONDS):        TOS
+ FORCED PRECONDTIONING CYCLES (PFCOND):0
+ PRECONDTIONING TYPE (PRETYPE):        0
+ FORCED POS. DEFINITE SETTING DURING PRECONDITIONING: (FPOSDEF):0
+ SIMPLE POS. DEFINITE SETTING: (POSDEF):-1
+0TABLES STEP OMITTED:    NO
+ NO. OF TABLES:           1
+ SEED NUMBER (SEED):    11456
+ NPDTYPE:    0
+ INTERPTYPE:    0
+ RANMETHOD:             3U
+ MC SAMPLES (ESAMPLE):    300
+ WRES SQUARE ROOT TYPE (WRESCHOL): EIGENVALUE
+0-- TABLE   1 --
+0RECORDS ONLY:    ALL
+04 COLUMNS APPENDED:    YES
+ PRINTED:                NO
+ HEADER:                YES
+ FILE TO BE FORWARDED:   NO
+ FORMAT:                S1PE11.4
+ IDFORMAT:
+ LFORMAT:
+ RFORMAT:
+ FIXED_EFFECT_ETAS:
+0USER-CHOSEN ITEMS:
+ ID TIME DV IPRED CWRES IWRE ETA1 ETA2
+1DOUBLE PRECISION PREDPP VERSION 7.5.1
+
+ ONE COMPARTMENT MODEL (ADVAN1)
+0MAXIMUM NO. OF BASIC PK PARAMETERS:   2
+0BASIC PK PARAMETERS (AFTER TRANSLATION):
+   ELIMINATION RATE (K) IS BASIC PK PARAMETER NO.:  1
+
+ TRANSLATOR WILL CONVERT PARAMETERS
+ CLEARANCE (CL) AND VOLUME (V) TO K (TRANS2)
+0COMPARTMENT ATTRIBUTES
+ COMPT. NO.   FUNCTION   INITIAL    ON/OFF      DOSE      DEFAULT    DEFAULT
+                         STATUS     ALLOWED    ALLOWED    FOR DOSE   FOR OBS.
+    1         CENTRAL      ON         NO         YES        YES        YES
+    2         OUTPUT       OFF        YES        NO         NO         NO
+1
+ ADDITIONAL PK PARAMETERS - ASSIGNMENT OF ROWS IN GG
+ COMPT. NO.                             INDICES
+              SCALE      BIOAVAIL.   ZERO-ORDER  ZERO-ORDER  ABSORB
+                         FRACTION    RATE        DURATION    LAG
+    1            3           *           *           *           *
+    2            *           -           -           -           -
+             - PARAMETER IS NOT ALLOWED FOR THIS MODEL
+             * PARAMETER IS NOT SUPPLIED BY PK SUBROUTINE;
+               WILL DEFAULT TO ONE IF APPLICABLE
+0DATA ITEM INDICES USED BY PRED ARE:
+   EVENT ID DATA ITEM IS DATA ITEM NO.:      5
+   TIME DATA ITEM IS DATA ITEM NO.:          2
+   DOSE AMOUNT DATA ITEM IS DATA ITEM NO.:   3
+   DOSE RATE DATA ITEM IS DATA ITEM NO.:     8
+   COMPT. NO. DATA ITEM IS DATA ITEM NO.:    7
+
+0PK SUBROUTINE CALLED WITH EVERY EVENT RECORD.
+ PK SUBROUTINE NOT CALLED AT NONEVENT (ADDITIONAL OR LAGGED) DOSE TIMES.
+0ERROR SUBROUTINE CALLED WITH EVERY EVENT RECORD.
+]]></nm:problem_information>
+<nm:problem_options
+ nm:data_checkout_run='no' nm:data_unit='2' nm:data_rewind='no' nm:data_nrec='60' nm:data_nitems='8' nm:data_id='1'
+ nm:data_l2='0' nm:data_dv='4' nm:data_mdv='6' nm:data_mrg='0' nm:data_raw='0' nm:data_rpt='0' nm:data_sub_array1='0'
+ nm:data_sub_array2='0' nm:data_sub_array3='0' nm:data_pred_indices='5,2,3,8,0,0,7,0,0,0,0'
+ nm:data_format='(e3.0,e5.0,e6.0,e20.0,3e2.0,e4.0)' nm:data_nobs='40' nm:data_nind='20' nm:data_mdv100='0'
+ nm:nthetat='2' nm:theta_bound_test_omitted='no' nm:omega_diagdim='2' nm:omega_bound_test_omitted='no'
+ nm:sigma_diagdim='1' nm:sigma_bound_test_omitted='no' nm:cov_omitted='no' nm:cov_matrix='rsr'
+ nm:cov_eigen_print='no' nm:cov_special='no' nm:cov_compressed='no' nm:cov_slow_gradient='noslow'
+ nm:cov_siglocov='-1' nm:cov_siglcov='-1' nm:cov_tol='-1' nm:cov_atol='-1' nm:cov_nofcov='no' nm:cov_cholroff='0'
+ nm:cov_knuthsumoff='-1' nm:cov_resume='no' nm:cov_sirsample='BLANK' nm:cov_thbnd='1' nm:cov_precond='0'
+ nm:cov_preconds='tos' nm:cov_pfcond='0' nm:cov_pretype='0' nm:cov_fposdef='0' nm:cov_posdef='-1' nm:tab_omitted='no'
+ nm:tab_number='1' nm:tab_seed='11456' nm:tab_npdtype='0' nm:tab_interptype='0' nm:tab_ranmethod='3u'
+ nm:tab_esample='300' nm:tab_wres='eigenvalue' nm:tab_fixedetas_01='BLANK' nm:pred_advan='1' nm:pred_evid='5'
+ nm:pred_time='2' nm:pred_amt='3' nm:pred_rate='8' nm:pred_cmt='7'
+/>
+<nm:theta_lb>
+<nm:val nm:name='1'>0.10000000000000001</nm:val>
+<nm:val nm:name='2'>1.0000000000000000</nm:val>
+</nm:theta_lb>
+<nm:theta_in>
+<nm:val nm:name='1'>7.5000000000000000</nm:val>
+<nm:val nm:name='2'>75.000000000000000</nm:val>
+</nm:theta_in>
+<nm:theta_ub>
+<nm:val nm:name='1'>100.00000000000000</nm:val>
+<nm:val nm:name='2'>500.00000000000000</nm:val>
+</nm:theta_ub>
+<nm:estimation nm:number='1' nm:type='0'>
+<nm:table_series>1</nm:table_series>
+<nm:estimation_method>foce</nm:estimation_method>
+<nm:estimation_title>First Order Conditional Estimation</nm:estimation_title>
+<nm:estimation_information><![CDATA[
+ ESTIMATION STEP OMITTED:                 NO
+ ANALYSIS TYPE:                           POPULATION
+ NUMBER OF SADDLE POINT RESET ITERATIONS:      0
+ GRADIENT METHOD USED:               NOSLOW
+ CONDITIONAL ESTIMATES USED:              YES
+ CENTERED ETA:                            NO
+ EPS-ETA INTERACTION:                     NO
+ LAPLACIAN OBJ. FUNC.:                    NO
+ NO. OF FUNCT. EVALS. ALLOWED:            9999
+ NO. OF SIG. FIGURES REQUIRED:            3
+ INTERMEDIATE PRINTOUT:                   YES
+ ESTIMATE OUTPUT TO MSF:                  NO
+ ABORT WITH PRED EXIT CODE 1:             NO
+ IND. OBJ. FUNC. VALUES SORTED:           NO
+ NUMERICAL DERIVATIVE
+       FILE REQUEST (NUMDER):               NONE
+ MAP (ETAHAT) ESTIMATION METHOD (OPTMAP):   0
+ ETA HESSIAN EVALUATION METHOD (ETADER):    0
+ INITIAL ETA FOR MAP ESTIMATION (MCETA):    0
+ SIGDIGITS FOR MAP ESTIMATION (SIGLO):      100
+ GRADIENT SIGDIGITS OF
+       FIXED EFFECTS PARAMETERS (SIGL):     100
+ NOPRIOR SETTING (NOPRIOR):                 0
+ NOCOV SETTING (NOCOV):                     OFF
+ DERCONT SETTING (DERCONT):                 OFF
+ FINAL ETA RE-EVALUATION (FNLETA):          1
+ EXCLUDE NON-INFLUENTIAL (NON-INFL.) ETAS
+       IN SHRINKAGE (ETASTYPE):             NO
+ NON-INFL. ETA CORRECTION (NONINFETA):      0
+ RAW OUTPUT FILE (FILE): /work/run.ext
+ EXCLUDE TITLE (NOTITLE):                   NO
+ EXCLUDE COLUMN LABELS (NOLABEL):           NO
+ FORMAT FOR ADDITIONAL FILES (FORMAT):      S1PE12.5
+ PARAMETER ORDER FOR OUTPUTS (ORDER):       TSOL
+ KNUTHSUMOFF:                               0
+ INCLUDE LNTWOPI:                           NO
+ INCLUDE CONSTANT TERM TO PRIOR (PRIORC):   NO
+ INCLUDE CONSTANT TERM TO OMEGA (ETA) (OLNTWOPI):NO
+ ADDITIONAL CONVERGENCE TEST (CTYPE=4)?:    NO
+ EM OR BAYESIAN METHOD USED:                 NONE
+
+]]></nm:estimation_information>
+<nm:estimation_options
+ nm:estim_omitted='no' nm:analysis_type='pop' nm:saddle_reset='0' nm:saddle_hess='0' nm:slow_gradient='noslow'
+ nm:cond_estim='yes' nm:centered_eta='no' nm:epseta_interaction='no' nm:laplace='no' nm:predflag='0' nm:maxfn='9999'
+ nm:nsig='3' nm:msfo='no' nm:abort='no' nm:objsort='no' nm:numder='0' nm:optmap='0' nm:etader='0' nm:mceta='0' nm:siglo='100'
+ nm:sigl='100' nm:noprior='0' nm:nocov='0' nm:dercont='0' nm:atol='0' nm:fnleta='1' nm:etastype='0' nm:noninfeta='0'
+ nm:file='/work/run.ext' nm:notitle='0' nm:nolabel='0' nm:format='s1pe12.5' nm:order='tsol' nm:knuthsumoff='0'
+ nm:lntwopi='0' nm:priorc='0' nm:olntwopi='0' nm:ctype='0'
+/>
+<nm:monitor>
+<nm:obj nm:iteration='0'>-17.594903015979167</nm:obj>
+<nm:obj nm:iteration='5'>-68.476845475589556</nm:obj>
+<nm:obj nm:iteration='10'>-70.138689219482217</nm:obj>
+<nm:obj nm:iteration='15'>-70.335530488579892</nm:obj>
+<nm:obj nm:iteration='20'>-70.361578085201785</nm:obj>
+<nm:obj nm:iteration='25'>-70.381595828591372</nm:obj>
+<nm:obj nm:iteration='30'>-70.399993677648808</nm:obj>
+<nm:obj nm:iteration='35'>-70.417341552448917</nm:obj>
+<nm:obj nm:iteration='40'>-70.433796774518456</nm:obj>
+<nm:obj nm:iteration='45'>-70.449476788437948</nm:obj>
+<nm:obj nm:iteration='50'>-70.464571676889733</nm:obj>
+<nm:obj nm:iteration='55'>-70.479163777271737</nm:obj>
+<nm:obj nm:iteration='60'>-70.493356896395795</nm:obj>
+<nm:obj nm:iteration='65'>-70.507138014791494</nm:obj>
+<nm:obj nm:iteration='70'>-70.520714245112288</nm:obj>
+<nm:obj nm:iteration='75'>-70.534342588999948</nm:obj>
+<nm:obj nm:iteration='80'>-70.548006807944901</nm:obj>
+<nm:obj nm:iteration='85'>-70.561956943562734</nm:obj>
+<nm:obj nm:iteration='90'>-70.587857390082434</nm:obj>
+<nm:obj nm:iteration='95'>-70.615895647049157</nm:obj>
+<nm:obj nm:iteration='100'>-70.620606584271925</nm:obj>
+<nm:obj nm:iteration='105'>-70.625219355142889</nm:obj>
+<nm:obj nm:iteration='110'>-70.629655253412849</nm:obj>
+<nm:obj nm:iteration='115'>-70.633916189832874</nm:obj>
+<nm:obj nm:iteration='120'>-70.638012410058536</nm:obj>
+<nm:obj nm:iteration='125'>-70.641975981931012</nm:obj>
+<nm:obj nm:iteration='130'>-70.645781641487005</nm:obj>
+<nm:obj nm:iteration='135'>-70.649464092470396</nm:obj>
+<nm:obj nm:iteration='140'>-70.653016628653674</nm:obj>
+<nm:obj nm:iteration='145'>-70.656448003453477</nm:obj>
+<nm:obj nm:iteration='150'>-70.659744736468966</nm:obj>
+<nm:obj nm:iteration='155'>-70.662937095592568</nm:obj>
+<nm:obj nm:iteration='160'>-70.666025561138980</nm:obj>
+<nm:obj nm:iteration='165'>-70.669015301490575</nm:obj>
+<nm:obj nm:iteration='170'>-70.671917554603084</nm:obj>
+<nm:obj nm:iteration='175'>-70.674719745238562</nm:obj>
+<nm:obj nm:iteration='180'>-70.677438650720177</nm:obj>
+<nm:obj nm:iteration='185'>-70.680064399665042</nm:obj>
+<nm:obj nm:iteration='190'>-70.682630536671752</nm:obj>
+<nm:obj nm:iteration='195'>-70.685099230870961</nm:obj>
+<nm:obj nm:iteration='200'>-70.687493812731645</nm:obj>
+<nm:obj nm:iteration='205'>-70.689884698248392</nm:obj>
+<nm:obj nm:iteration='210'>-70.692031887120564</nm:obj>
+<nm:obj nm:iteration='215'>-70.694158693593309</nm:obj>
+<nm:obj nm:iteration='220'>-70.696259519916353</nm:obj>
+<nm:obj nm:iteration='225'>-70.698331354585505</nm:obj>
+<nm:obj nm:iteration='230'>-70.700336968307809</nm:obj>
+<nm:obj nm:iteration='235'>-70.702294852211168</nm:obj>
+<nm:obj nm:iteration='240'>-70.704184895645270</nm:obj>
+<nm:obj nm:iteration='245'>-70.706025275136895</nm:obj>
+<nm:obj nm:iteration='250'>-70.707812078826819</nm:obj>
+<nm:obj nm:iteration='255'>-70.709552536141516</nm:obj>
+<nm:obj nm:iteration='260'>-70.711262897475649</nm:obj>
+<nm:obj nm:iteration='265'>-70.712922117148736</nm:obj>
+<nm:obj nm:iteration='270'>-70.714566445166867</nm:obj>
+<nm:obj nm:iteration='275'>-70.716115450739835</nm:obj>
+<nm:obj nm:iteration='280'>-70.717660256055865</nm:obj>
+<nm:obj nm:iteration='285'>-70.719176329033857</nm:obj>
+<nm:obj nm:iteration='290'>-70.720525095946925</nm:obj>
+<nm:obj nm:iteration='295'>-70.721873073143314</nm:obj>
+<nm:obj nm:iteration='300'>-70.723171434677909</nm:obj>
+<nm:obj nm:iteration='305'>-70.724444941192615</nm:obj>
+<nm:obj nm:iteration='310'>-70.725698592713357</nm:obj>
+<nm:obj nm:iteration='315'>-70.726927016250713</nm:obj>
+<nm:obj nm:iteration='320'>-70.728145624314308</nm:obj>
+<nm:obj nm:iteration='325'>-70.729356503866526</nm:obj>
+<nm:obj nm:iteration='330'>-70.730565700212608</nm:obj>
+<nm:obj nm:iteration='335'>-70.731767749020932</nm:obj>
+<nm:obj nm:iteration='340'>-70.732946758278104</nm:obj>
+<nm:obj nm:iteration='345'>-70.734099294241815</nm:obj>
+<nm:obj nm:iteration='350'>-70.735227845002100</nm:obj>
+<nm:obj nm:iteration='355'>-70.736324837648112</nm:obj>
+<nm:obj nm:iteration='360'>-70.737405151669336</nm:obj>
+<nm:obj nm:iteration='365'>-70.738457794058220</nm:obj>
+<nm:obj nm:iteration='370'>-70.739489513305600</nm:obj>
+<nm:obj nm:iteration='375'>-70.740500483247658</nm:obj>
+<nm:obj nm:iteration='380'>-70.741489904488006</nm:obj>
+<nm:obj nm:iteration='385'>-70.742461346310137</nm:obj>
+<nm:obj nm:iteration='390'>-70.743414812341811</nm:obj>
+<nm:obj nm:iteration='395'>-70.744343746404496</nm:obj>
+<nm:obj nm:iteration='400'>-70.745253329177643</nm:obj>
+<nm:obj nm:iteration='405'>-70.746149106727103</nm:obj>
+<nm:obj nm:iteration='410'>-70.747026941842648</nm:obj>
+<nm:obj nm:iteration='415'>-70.747886165287866</nm:obj>
+<nm:obj nm:iteration='420'>-70.748726607697520</nm:obj>
+<nm:obj nm:iteration='425'>-70.749550241586576</nm:obj>
+<nm:obj nm:iteration='430'>-70.750362472384964</nm:obj>
+<nm:obj nm:iteration='435'>-70.751164242571889</nm:obj>
+<nm:obj nm:iteration='440'>-70.751946307011821</nm:obj>
+<nm:obj nm:iteration='445'>-70.752712653179429</nm:obj>
+<nm:obj nm:iteration='450'>-70.753464612353810</nm:obj>
+<nm:obj nm:iteration='455'>-70.754206025195813</nm:obj>
+<nm:obj nm:iteration='460'>-70.754932251450427</nm:obj>
+<nm:obj nm:iteration='465'>-70.755643482698432</nm:obj>
+<nm:obj nm:iteration='470'>-70.756335838561540</nm:obj>
+<nm:obj nm:iteration='475'>-70.757024439474762</nm:obj>
+<nm:obj nm:iteration='480'>-70.757703681329659</nm:obj>
+<nm:obj nm:iteration='485'>-70.758373529771774</nm:obj>
+<nm:obj nm:iteration='490'>-70.759019532606032</nm:obj>
+<nm:obj nm:iteration='495'>-70.759657672235107</nm:obj>
+<nm:obj nm:iteration='500'>-70.760292145708320</nm:obj>
+<nm:obj nm:iteration='505'>-70.760913474377318</nm:obj>
+<nm:obj nm:iteration='510'>-70.761528747702371</nm:obj>
+<nm:obj nm:iteration='515'>-70.762129151846096</nm:obj>
+<nm:obj nm:iteration='520'>-70.762722891486007</nm:obj>
+<nm:obj nm:iteration='525'>-70.763293483250649</nm:obj>
+<nm:obj nm:iteration='530'>-70.763849432328286</nm:obj>
+<nm:obj nm:iteration='535'>-70.764404721314520</nm:obj>
+<nm:obj nm:iteration='540'>-70.764960989302637</nm:obj>
+<nm:obj nm:iteration='545'>-70.765494288968043</nm:obj>
+<nm:obj nm:iteration='550'>-70.766019850127279</nm:obj>
+<nm:obj nm:iteration='555'>-70.766545827967704</nm:obj>
+<nm:obj nm:iteration='560'>-70.767068581261341</nm:obj>
+<nm:obj nm:iteration='565'>-70.767586124685224</nm:obj>
+<nm:obj nm:iteration='570'>-70.768098409845422</nm:obj>
+<nm:obj nm:iteration='575'>-70.768591488271568</nm:obj>
+<nm:obj nm:iteration='580'>-70.769076180947721</nm:obj>
+<nm:obj nm:iteration='585'>-70.769540509046081</nm:obj>
+<nm:obj nm:iteration='590'>-70.769996172352691</nm:obj>
+<nm:obj nm:iteration='595'>-70.770448936752956</nm:obj>
+<nm:obj nm:iteration='600'>-70.770901576584023</nm:obj>
+<nm:obj nm:iteration='605'>-70.771354221470702</nm:obj>
+<nm:obj nm:iteration='610'>-70.771799272868435</nm:obj>
+<nm:obj nm:iteration='615'>-70.772243615365170</nm:obj>
+<nm:obj nm:iteration='620'>-70.772680264656387</nm:obj>
+<nm:obj nm:iteration='625'>-70.773099689569889</nm:obj>
+<nm:obj nm:iteration='630'>-70.773495207163876</nm:obj>
+<nm:obj nm:iteration='635'>-70.773888746520299</nm:obj>
+<nm:obj nm:iteration='640'>-70.774276921506896</nm:obj>
+<nm:obj nm:iteration='645'>-70.774677073920429</nm:obj>
+<nm:obj nm:iteration='650'>-70.775061355152360</nm:obj>
+<nm:obj nm:iteration='655'>-70.775442581857519</nm:obj>
+<nm:obj nm:iteration='660'>-70.775813179625160</nm:obj>
+<nm:obj nm:iteration='665'>-70.776174857143914</nm:obj>
+<nm:obj nm:iteration='670'>-70.776526108926447</nm:obj>
+<nm:obj nm:iteration='675'>-70.776875424248502</nm:obj>
+<nm:obj nm:iteration='680'>-70.777218894636249</nm:obj>
+<nm:obj nm:iteration='685'>-70.777558714971320</nm:obj>
+<nm:obj nm:iteration='690'>-70.777899905282027</nm:obj>
+<nm:obj nm:iteration='695'>-70.778232877959624</nm:obj>
+<nm:obj nm:iteration='700'>-70.778561605546273</nm:obj>
+<nm:obj nm:iteration='705'>-70.778888437941490</nm:obj>
+<nm:obj nm:iteration='710'>-70.779220613220588</nm:obj>
+<nm:obj nm:iteration='715'>-70.779540503124863</nm:obj>
+<nm:obj nm:iteration='720'>-70.779849662974542</nm:obj>
+<nm:obj nm:iteration='725'>-70.780158496825166</nm:obj>
+<nm:obj nm:iteration='730'>-70.780464608070346</nm:obj>
+<nm:obj nm:iteration='735'>-70.780765738052850</nm:obj>
+<nm:obj nm:iteration='740'>-70.781064592560057</nm:obj>
+<nm:obj nm:iteration='745'>-70.781360011138091</nm:obj>
+<nm:obj nm:iteration='750'>-70.781660731622949</nm:obj>
+<nm:obj nm:iteration='755'>-70.781961031998932</nm:obj>
+<nm:obj nm:iteration='760'>-70.782253957096387</nm:obj>
+<nm:obj nm:iteration='765'>-70.782554025826613</nm:obj>
+<nm:obj nm:iteration='770'>-70.782846344848465</nm:obj>
+<nm:obj nm:iteration='775'>-70.783136297314513</nm:obj>
+<nm:obj nm:iteration='780'>-70.783421036026027</nm:obj>
+<nm:obj nm:iteration='785'>-70.783714365087519</nm:obj>
+<nm:obj nm:iteration='790'>-70.783989952863436</nm:obj>
+<nm:obj nm:iteration='795'>-70.784276586758011</nm:obj>
+<nm:obj nm:iteration='800'>-70.784540771585696</nm:obj>
+<nm:obj nm:iteration='805'>-70.784800388821481</nm:obj>
+<nm:obj nm:iteration='810'>-70.785053412166292</nm:obj>
+<nm:obj nm:iteration='815'>-70.785303855823486</nm:obj>
+<nm:obj nm:iteration='820'>-70.785552764653161</nm:obj>
+<nm:obj nm:iteration='825'>-70.785798575907435</nm:obj>
+<nm:obj nm:iteration='830'>-70.786043378369797</nm:obj>
+<nm:obj nm:iteration='835'>-70.786288360251120</nm:obj>
+<nm:obj nm:iteration='840'>-70.786527698134663</nm:obj>
+<nm:obj nm:iteration='845'>-70.786764846195766</nm:obj>
+<nm:obj nm:iteration='850'>-70.787006531175948</nm:obj>
+<nm:obj nm:iteration='855'>-70.787249565208612</nm:obj>
+<nm:obj nm:iteration='860'>-70.787485491115689</nm:obj>
+<nm:obj nm:iteration='865'>-70.787723013222660</nm:obj>
+<nm:obj nm:iteration='870'>-70.787953610161949</nm:obj>
+<nm:obj nm:iteration='875'>-70.788186946563172</nm:obj>
+<nm:obj nm:iteration='880'>-70.788409084577751</nm:obj>
+<nm:obj nm:iteration='885'>-70.788627624232092</nm:obj>
+<nm:obj nm:iteration='890'>-70.788855232612562</nm:obj>
+<nm:obj nm:iteration='895'>-70.789077245491058</nm:obj>
+<nm:obj nm:iteration='900'>-70.789307554990273</nm:obj>
+<nm:obj nm:iteration='905'>-70.789528228605519</nm:obj>
+<nm:obj nm:iteration='910'>-70.789738664758701</nm:obj>
+<nm:obj nm:iteration='915'>-70.789941710056354</nm:obj>
+<nm:obj nm:iteration='916'>-70.789985544760697</nm:obj>
+</nm:monitor>
+<nm:termination_status>131</nm:termination_status>
+<nm:termination_nfuncevals>10006</nm:termination_nfuncevals>
+<nm:termination_sigdigits>0.18673090552300675</nm:termination_sigdigits>
+<nm:termination_information><![CDATA[
+0MINIMIZATION TERMINATED
+ DUE TO MAX. NO. OF FUNCTION EVALUATIONS EXCEEDED
+ NO. OF FUNCTION EVALUATIONS USED:    10006
+ NO. OF SIG. DIGITS UNREPORTABLE
+]]></nm:termination_information>
+<nm:termination_txtmsg>
+<nm:val nm:name='1'>50</nm:val>
+<nm:val nm:name='2'>51</nm:val>
+<nm:val nm:name='3'>39</nm:val>
+</nm:termination_txtmsg>
+<nm:etabar>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='ETA1'>8.2819228875305462E-005</nm:col>
+<nm:col nm:cname='ETA2'>-1.8531180105570700E-004</nm:col>
+</nm:row>
+</nm:etabar>
+<nm:etabarse>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='ETA1'>9.1006869924827469E-002</nm:col>
+<nm:col nm:cname='ETA2'>6.7538129426405136E-002</nm:col>
+</nm:row>
+</nm:etabarse>
+<nm:etabarn>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='ETA1'>20</nm:col>
+<nm:col nm:cname='ETA2'>20</nm:col>
+</nm:row>
+</nm:etabarn>
+<nm:etabarpval>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='ETA1'>0.99927389237692232</nm:col>
+<nm:col nm:cname='ETA2'>0.99781074336128450</nm:col>
+</nm:row>
+</nm:etabarpval>
+<nm:etashrinksd>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='ETA1'>0.24048511693481878</nm:col>
+<nm:col nm:cname='ETA2'>0.24474235653627607</nm:col>
+</nm:row>
+</nm:etashrinksd>
+<nm:etashrinkvr>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='ETA1'>0.48039190295495748</nm:col>
+<nm:col nm:cname='ETA2'>0.48888572486172066</nm:col>
+</nm:row>
+</nm:etashrinkvr>
+<nm:ebvshrinksd>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='EBV1'>9.2137026905714237E-002</nm:col>
+<nm:col nm:cname='EBV2'>0.12437048721164468</nm:col>
+</nm:row>
+</nm:ebvshrinksd>
+<nm:ebvshrinkvr>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='EBV1'>0.18418916149415512</nm:col>
+<nm:col nm:cname='EBV2'>0.24858629424240117</nm:col>
+</nm:row>
+</nm:ebvshrinkvr>
+<nm:relativeinf>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='REL1'>99.815796290996374</nm:col>
+<nm:col nm:cname='REL2'>99.751399167633579</nm:col>
+</nm:row>
+</nm:relativeinf>
+<nm:epsshrinksd>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='EPS1'>93.794387597533174</nm:col>
+</nm:row>
+</nm:epsshrinksd>
+<nm:epsshrinkvr>
+<nm:row nm:rname='SUBPOP1'>
+<nm:col nm:cname='EPS1'>99.614903747103497</nm:col>
+</nm:row>
+</nm:epsshrinkvr>
+<nm:estimation_elapsed_time>1.73</nm:estimation_elapsed_time>
+<nm:final_objective_function_text>MINIMUM VALUE OF OBJECTIVE FUNCTION</nm:final_objective_function_text>
+<nm:final_objective_function>-70.789985544760697</nm:final_objective_function>
+<nm:theta>
+<nm:val nm:name='1'>4.1256465573755143</nm:val>
+<nm:val nm:name='2'>70.078707604955611</nm:val>
+</nm:theta>
+<nm:omega>
+<nm:row nm:rname='1'>
+<nm:col nm:cname='1'>0.16644459382191606</nm:col>
+</nm:row>
+<nm:row nm:rname='2'>
+<nm:col nm:cname='1'>0.0000000000000000</nm:col>
+<nm:col nm:cname='2'>9.1676170237749308E-002</nm:col>
+</nm:row>
+</nm:omega>
+<nm:sigma>
+<nm:row nm:rname='1'>
+<nm:col nm:cname='1'>1.6177637333552881E-004</nm:col>
+</nm:row>
+</nm:sigma>
+<nm:omegac>
+<nm:row nm:rname='1'>
+<nm:col nm:cname='1'>0.40797621722585259</nm:col>
+</nm:row>
+<nm:row nm:rname='2'>
+<nm:col nm:cname='1'>0.0000000000000000</nm:col>
+<nm:col nm:cname='2'>0.30278072963408570</nm:col>
+</nm:row>
+</nm:omegac>
+<nm:sigmac>
+<nm:row nm:rname='1'>
+<nm:col nm:cname='1'>1.2719134142524357E-002</nm:col>
+</nm:row>
+</nm:sigmac>
+</nm:estimation>
+<nm:post_process_times>
+<nm:post_elapsed_time>0.03</nm:post_elapsed_time>
+<nm:finaloutput_elapsed_time>0.00</nm:finaloutput_elapsed_time>
+</nm:post_process_times>
+</nm:problem>
+</nm:nonmem>
+<nm:stop_datetime>2026-04-10T04:24:11.509</nm:stop_datetime>
+<nm:total_cputime>1.761</nm:total_cputime>
+</nm:output>

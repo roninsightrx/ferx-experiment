@@ -1,0 +1,58 @@
+Warming up JIT...
+Warm-up done, starting timed fit...
+Using 1 thread(s)
+[ Info: Evaluation 1: OFV = -39.629
+[ Info: Evaluation 7: OFV = -218.743
+[ Info: Evaluation 12: OFV = -222.857
+[ Info: Evaluation 16: OFV = -226.190
+[ Info: Evaluation 45: OFV = -227.780
+[ Info: Evaluation 50: OFV = -228.058
+[ Info: Evaluation 56: OFV = -228.645
+[ Info: Evaluation 57: OFV = -229.187
+[ Info: Evaluation 61: OFV = -230.835
+[ Info: Evaluation 67: OFV = -230.915
+[ Info: Evaluation 90: OFV = -231.092
+[ Info: Evaluation 143: OFV = -231.217
+[ Info: Evaluation 144: OFV = -231.230
+[ Info: FOCE optimization max iterations reached in 8000 evaluations (177.4 s, |∇|∞ = 2.92e+01)
+[ Info: Final OFV = -231.230
+[ Info: Running covariance step...
+
+============================================================
+  FOCE Estimation Results: TwoCptIV
+============================================================
+  Method:       FOCE
+  Minimisation: FAILED
+  OFV (-2LL):   -231.230
+  AIC:          -201.230
+  BIC:          -151.755
+  Subjects:     100
+  Observations: 200
+  Parameters:   15
+  Iterations:   8000
+
+  THETA:
+    Name              Estimate        SE          %RSE
+  -------------------------------------------------------
+    TVCL                     4.354     0.08264       1.9%
+    TVV1                     21.99     0.04802       0.2%
+    TVQ                      1.681      0.3222      19.2%
+    TVV2                     21.96      0.8496       3.9%
+
+  OMEGA (variance):
+    OMEGA(1,1) = 0.1225
+    OMEGA(2,2) = 0.09865
+    OMEGA(3,3) = 0.2736
+    OMEGA(4,4) = 0.3178
+
+  SIGMA:
+    SIGMA(1) = 0.04483
+
+  WARNINGS:
+    ! Outer optimizer did not converge — results may be unreliable
+============================================================
+
+
+Results written to /Users/ronkeizer/git/insightrx/ferx-experiment/results/julia/2cpt_iv_medium_sparse/
+  params.csv, sdtab.csv, summary.txt
+  Runtime: 188.64s

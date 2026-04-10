@@ -1,0 +1,171 @@
+# NLME Engine Benchmarking Experiment Configuration
+# True parameters, initial estimates, and scenario definitions
+
+[experiment]
+seed = 42
+engines = ["julia", "ferx", "nonmem"]
+
+# ---------------------------------------------------------------------------
+# Dataset sizes
+# ---------------------------------------------------------------------------
+[sizes]
+small  = 20
+medium = 100
+# large = 1000   # uncomment to add large datasets (linear models only)
+
+# ---------------------------------------------------------------------------
+# Sampling schedules
+# ---------------------------------------------------------------------------
+[sampling.sparse]
+n_obs = 2
+description = "2 obs/subject from time windows"
+
+[sampling.dense]
+n_obs = 8
+description = "8 obs/subject at fixed times"
+
+[sampling.mixed]
+description = "50% sparse, 50% dense subjects"
+
+# ---------------------------------------------------------------------------
+# Observation time windows
+# ---------------------------------------------------------------------------
+[obs_times]
+iv_dense    = [0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 12.0, 24.0]
+oral_dense  = [0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 24.0, 48.0]
+
+# Sparse: pick 2 from these windows (early + late)
+iv_sparse_windows   = [[0.25, 0.5, 1.0, 2.0], [4.0, 8.0, 12.0, 24.0]]
+oral_sparse_windows = [[0.25, 0.5, 1.0, 2.0],  [4.0, 8.0, 24.0, 48.0]]
+
+# ---------------------------------------------------------------------------
+# Dosing
+# ---------------------------------------------------------------------------
+[dosing]
+iv_amt   = 100.0    # mg, IV bolus
+oral_amt = 100.0    # mg, oral dose
+cmt_iv   = 1        # central compartment
+cmt_oral = 1        # depot/absorption compartment
+
+# ---------------------------------------------------------------------------
+# Model: 1cpt_iv
+# ---------------------------------------------------------------------------
+[models.1cpt_iv]
+type       = "linear"
+route      = "iv"
+method     = "foce"
+pk_model   = "one_cpt_iv_bolus"
+
+[models.1cpt_iv.true_params]
+theta       = { TVCL = 5.0, TVV = 50.0 }
+omega       = { ETA_CL = 0.09, ETA_V = 0.09 }
+sigma       = { PROP_ERR = 0.04 }
+
+[models.1cpt_iv.init_params]
+theta       = { TVCL = 7.5, TVV = 75.0 }
+omega       = { ETA_CL = 0.135, ETA_V = 0.135 }
+sigma       = { PROP_ERR = 0.06 }
+
+[models.1cpt_iv.bounds]
+TVCL = [0.1, 100.0]
+TVV  = [1.0, 500.0]
+
+# ---------------------------------------------------------------------------
+# Model: 1cpt_oral
+# ---------------------------------------------------------------------------
+[models.1cpt_oral]
+type       = "linear"
+route      = "oral"
+method     = "foce"
+pk_model   = "one_cpt_oral"
+
+[models.1cpt_oral.true_params]
+theta       = { TVCL = 5.0, TVV = 50.0, TVKA = 0.7 }
+omega       = { ETA_CL = 0.09, ETA_V = 0.09, ETA_KA = 0.15 }
+sigma       = { PROP_ERR = 0.04 }
+
+[models.1cpt_oral.init_params]
+theta       = { TVCL = 7.5, TVV = 75.0, TVKA = 1.05 }
+omega       = { ETA_CL = 0.135, ETA_V = 0.135, ETA_KA = 0.225 }
+sigma       = { PROP_ERR = 0.06 }
+
+[models.1cpt_oral.bounds]
+TVCL = [0.1, 100.0]
+TVV  = [1.0, 500.0]
+TVKA = [0.01, 50.0]
+
+# ---------------------------------------------------------------------------
+# Model: 2cpt_iv
+# ---------------------------------------------------------------------------
+[models.2cpt_iv]
+type       = "linear"
+route      = "iv"
+method     = "foce"
+pk_model   = "two_cpt_iv_bolus"
+
+[models.2cpt_iv.true_params]
+theta       = { TVCL = 5.0, TVV1 = 20.0, TVQ = 3.0, TVV2 = 40.0 }
+omega       = { ETA_CL = 0.09, ETA_V1 = 0.09, ETA_Q = 0.09, ETA_V2 = 0.09 }
+sigma       = { PROP_ERR = 0.04 }
+
+[models.2cpt_iv.init_params]
+theta       = { TVCL = 7.5, TVV1 = 30.0, TVQ = 4.5, TVV2 = 60.0 }
+omega       = { ETA_CL = 0.135, ETA_V1 = 0.135, ETA_Q = 0.135, ETA_V2 = 0.135 }
+sigma       = { PROP_ERR = 0.06 }
+
+[models.2cpt_iv.bounds]
+TVCL = [0.1, 100.0]
+TVV1 = [1.0, 500.0]
+TVQ  = [0.01, 100.0]
+TVV2 = [1.0, 500.0]
+
+# ---------------------------------------------------------------------------
+# Model: 2cpt_oral
+# ---------------------------------------------------------------------------
+[models.2cpt_oral]
+type       = "linear"
+route      = "oral"
+method     = "foce"
+pk_model   = "two_cpt_oral"
+
+[models.2cpt_oral.true_params]
+theta       = { TVCL = 5.0, TVV1 = 20.0, TVQ = 3.0, TVV2 = 40.0, TVKA = 0.7 }
+omega       = { ETA_CL = 0.09, ETA_V1 = 0.09, ETA_Q = 0.09, ETA_V2 = 0.09, ETA_KA = 0.15 }
+sigma       = { PROP_ERR = 0.04 }
+
+[models.2cpt_oral.init_params]
+theta       = { TVCL = 7.5, TVV1 = 30.0, TVQ = 4.5, TVV2 = 60.0, TVKA = 1.05 }
+omega       = { ETA_CL = 0.135, ETA_V1 = 0.135, ETA_Q = 0.135, ETA_V2 = 0.135, ETA_KA = 0.225 }
+sigma       = { PROP_ERR = 0.06 }
+
+[models.2cpt_oral.bounds]
+TVCL = [0.1, 100.0]
+TVV1 = [1.0, 500.0]
+TVQ  = [0.01, 100.0]
+TVV2 = [1.0, 500.0]
+TVKA = [0.01, 50.0]
+
+# ---------------------------------------------------------------------------
+# Model: 1cpt_mm_oral (Michaelis-Menten elimination, ODE)
+# ---------------------------------------------------------------------------
+[models.1cpt_mm_oral]
+type       = "nonlinear"
+route      = "oral"
+method     = "focei"
+pk_model   = "ode"
+
+[models.1cpt_mm_oral.true_params]
+theta       = { TVVMAX = 4.0, TVKM = 6.0, TVV = 12.0, TVKA = 1.5 }
+omega       = { ETA_VMAX = 0.15, ETA_V = 0.10 }
+sigma       = { PROP_ERR = 0.04 }
+
+[models.1cpt_mm_oral.init_params]
+theta       = { TVVMAX = 6.0, TVKM = 9.0, TVV = 18.0, TVKA = 2.25 }
+omega       = { ETA_VMAX = 0.225, ETA_V = 0.15 }
+sigma       = { PROP_ERR = 0.06 }
+
+[models.1cpt_mm_oral.bounds]
+TVVMAX = [0.1, 50.0]
+TVKM   = [0.1, 100.0]
+TVV    = [1.0, 200.0]
+TVKA   = [0.05, 20.0]
